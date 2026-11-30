@@ -1,0 +1,90 @@
+{
+  "C01": {
+    "codec_name": "h264",
+    "width": 3856,
+    "height": 2148,
+    "r_frame_rate": "24/1",
+    "duration": "3.041667",
+    "nb_frames": "73"
+  },
+  "C02": {
+    "codec_name": "h264",
+    "width": 3856,
+    "height": 2148,
+    "r_frame_rate": "24/1",
+    "duration": "3.041667",
+    "nb_frames": "73"
+  },
+  "C03": {
+    "codec_name": "h264",
+    "width": 3856,
+    "height": 2148,
+    "r_frame_rate": "24/1",
+    "duration": "3.041667",
+    "nb_frames": "73"
+  },
+  "C04": {
+    "codec_name": "h264",
+    "width": 3856,
+    "height": 2148,
+    "r_frame_rate": "24/1",
+    "duration": "3.041667",
+    "nb_frames": "73"
+  },
+  "C05": {
+    "codec_name": "h264",
+    "width": 3856,
+    "height": 2148,
+    "r_frame_rate": "24/1",
+    "duration": "3.041667",
+    "nb_frames": "73"
+  },
+  "C06": {
+    "codec_name": "h264",
+    "width": 3856,
+    "height": 2148,
+    "r_frame_rate": "24/1",
+    "duration": "3.041667",
+    "nb_frames": "73"
+  },
+  "C07": {
+    "codec_name": "h264",
+    "width": 3856,
+    "height": 2148,
+    "r_frame_rate": "24/1",
+    "duration": "3.041667",
+    "nb_frames": "73"
+  },
+  "C08": {
+    "codec_name": "h264",
+    "width": 3856,
+    "height": 2148,
+    "r_frame_rate": "24/1",
+    "duration": "3.041667",
+    "nb_frames": "73"
+  },
+  "C09": {
+    "codec_name": "h264",
+    "width": 3856,
+    "height": 2148,
+    "r_frame_rate": "24/1",
+    "duration": "3.041667",
+    "nb_frames": "73"
+  },
+  "C10": {
+    "codec_name": "h264",
+    "width": 3856,
+    "height": 2148,
+    "r_frame_rate": "24/1",
+    "duration": "3.041667",
+    "nb_frames": "73"
+  },
+  "C11": {
+    "codec_name": "h264",
+    "width": 3856,
+    "height": 2148,
+    "r_frame_rate": "24/1",
+    "duration": "3.041667",
+    "nb_frames": "73"
+  }
+}
