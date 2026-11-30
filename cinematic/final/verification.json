@@ -1,0 +1,36 @@
+{
+  "desktop": {
+    "codec_name": "h264",
+    "profile": "High",
+    "width": 1920,
+    "height": 1080,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "24/1",
+    "duration": "33.041667",
+    "nb_frames": "793",
+    "size_MB": 24.19,
+    "keyframes": 67,
+    "keyframe_gaps_s": [
+      0.5
+    ],
+    "faststart": true,
+    "black_or_freeze": []
+  },
+  "mobile": {
+    "codec_name": "h264",
+    "profile": "High",
+    "width": 1080,
+    "height": 1920,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "24/1",
+    "duration": "33.041667",
+    "nb_frames": "793",
+    "size_MB": 27.4,
+    "keyframes": 67,
+    "keyframe_gaps_s": [
+      0.5
+    ],
+    "faststart": true,
+    "black_or_freeze": []
+  }
+}
