@@ -1,0 +1,26 @@
+---
+/* Server-rendered menu for one branch. Every item is real HTML text, so it
+   is searchable, indexable and readable by screen readers. */
+import { menuFor, formatPrice, styles, slugify, type MenuSection } from '../data/site';
+interface Props { branchId: string; headingLevel?: 'h3' | 'h2'; idPrefix?: string }
+const { branchId, headingLevel = 'h3', idPrefix = '' } = Astro.props;
+const sections: MenuSection[] = menuFor(branchId);
+const H = headingLevel;
+---
+{sections.map((s) => (
+  <section class="menu-section" id={`${idPrefix}${slugify(s.section)}`} data-menu-section>
+    <H>{s.section}</H>
+    {s.note && <p class="note">{s.note}</p>}
+    {s.columns && <p class="cols">Prices: {s.columns}</p>}
+    <ul class="menu-items">
+      {s.items.map((it) => (
+        <li class="menu-item" data-menu-item data-search={`${it.name} ${it.description ?? ''} ${s.section}`.toLowerCase()} {...(it.needs_check ? { 'data-needs-check': '' } : {})}>
+          <span class="n">{it.name}</span>
+          <span class="p">{formatPrice(it.price)} <span class="sr-only">EGP</span></span>
+          {styles(it.price).length > 0 && <span class="t">{styles(it.price).join(' · ')}</span>}
+          {it.description && <span class="d">{it.description}</span>}
+        </li>
+      ))}
+    </ul>
+  </section>
+))}

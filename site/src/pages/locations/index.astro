@@ -1,0 +1,33 @@
+---
+import Base from '../../layouts/Base.astro';
+import { BRANCHES } from '../../data/site';
+const cities = ['El Gouna', 'Cairo'] as const;
+---
+<Base title="Locations" description="Find a Daily Dose: Abu Tig Marina in El Gouna, plus Mivida, The Driive, O West and West El Balad in Cairo.">
+  <div class="page">
+    <header class="top">
+      <p class="eyebrow">locations</p>
+      <h1 class="display h2">see you tomorrow?</h1>
+    </header>
+    {cities.map((c) => (
+      <section style="margin-top:2rem">
+        <h2 class="display h3">{c.toLowerCase()}.</h2>
+        <ul class="grid">
+          {BRANCHES.filter((b) => b.city === c).map((b) => (
+            <li>
+              <h3><a href={`/locations/${b.id}/`}>{b.name}</a></h3>
+              <p class="muted">{b.area} · {b.format}{b.hours && ` · ${b.hours}`}</p>
+              <p class="links"><a class="link" href={b.maps} target="_blank" rel="noopener">Directions →</a><a class="link" href={`/menu/${b.id}/`}>Menu</a>{b.talabat && <a class="link" href={b.talabat} target="_blank" rel="noopener">Talabat</a>}</p>
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))}
+  </div>
+</Base>
+<style>
+  .grid { list-style: none; padding: 0; margin-top: 1rem; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1rem; }
+  .grid li { background: var(--surface); border-radius: var(--r); padding: 1.3rem 1.4rem; box-shadow: var(--shadow); }
+  .grid h3 a { text-decoration: none; font-size: 1.2rem; }
+  .links { display: flex; gap: 1rem; margin-top: .6rem; }
+</style>

@@ -1,0 +1,64 @@
+---
+import Base from '../../layouts/Base.astro';
+import { BRANCHES, LINKS, type Branch } from '../../data/site';
+
+export function getStaticPaths() {
+  return BRANCHES.map((b) => ({ params: { branch: b.id }, props: { b } }));
+}
+const { b } = Astro.props as { b: Branch };
+const others = BRANCHES.filter((x) => x.id !== b.id);
+
+const jsonld = {
+  '@context': 'https://schema.org',
+  '@type': 'CafeOrCoffeeShop',
+  name: `Daily Dose Coffee Roasters — ${b.name}`,
+  url: `https://www.dailydosecoffee.co/locations/${b.id}/`,
+  image: 'https://www.dailydosecoffee.co/media/poster-desktop.jpg',
+  address: { '@type': 'PostalAddress', addressLocality: b.area, addressCountry: 'EG' },
+  hasMap: b.maps,
+  hasMenu: `https://www.dailydosecoffee.co/menu/${b.id}/`,
+  servesCuisine: 'Coffee',
+  priceRange: 'EGP',
+  ...(b.phone ? { telephone: b.phone } : {}),
+  // only El Gouna's hours are published
+  ...(b.id === 'abu-tig-marina' ? { openingHours: 'Mo-Su 08:00-23:00' } : {}),
+  sameAs: [LINKS.instagram],
+};
+---
+<Base title={`${b.name}, ${b.area}`} description={`Daily Dose ${b.name} in ${b.area}: directions, ${b.hours ? 'opening hours, ' : ''}menu and prices.`} jsonld={jsonld}>
+  <div class="page">
+    <div class="loc">
+      <div>
+        <p class="eyebrow">{b.area} · {b.format}</p>
+        <h1 class="display h2">{b.name}.</h1>
+        <dl class="facts">
+          <div><dt>Hours</dt><dd>{b.hours ?? 'See today’s hours on Google Maps'}</dd></div>
+          {b.phone && <div><dt>Phone</dt><dd><a href={`tel:${b.phone.replace(/\s/g, '')}`}>{b.phone}</a></dd></div>}
+          <div><dt>Menu</dt><dd>{b.menuType === 'kiosk' ? 'Kiosk menu (shared with ' + BRANCHES.filter((x) => x.menuType === 'kiosk' && x.id !== b.id).map((x) => x.name).join(', ') + ')' : `${b.name} menu`}</dd></div>
+        </dl>
+        <div class="actions">
+          <a class="btn" href={b.maps} target="_blank" rel="noopener">Get directions</a>
+          <a class="btn alt" href={`/menu/${b.id}/`}>See the menu</a>
+          {b.talabat && <a class="btn alt" href={b.talabat} target="_blank" rel="noopener">Order on Talabat</a>}
+        </div>
+        <p class="muted" style="margin-top:1.4rem">Been here? <a class="link" href={b.maps} target="_blank" rel="noopener">Leave a review on Google Maps</a>.</p>
+      </div>
+      <img class="hero" src="/frames/F12-m.jpg" alt="An iced latte in a clear Daily Dose cup on a terrazzo counter" width="720" height="1280" loading="lazy" />
+    </div>
+    <h2 class="display h3" style="margin-top:4rem">other spots.</h2>
+    <ul class="others">
+      {others.map((o) => <li><a href={`/locations/${o.id}/`}><b>{o.name}</b><span class="muted">{o.area}</span></a></li>)}
+    </ul>
+  </div>
+</Base>
+<style>
+  .loc { display: grid; grid-template-columns: 1.2fr .8fr; gap: 3rem; align-items: center; }
+  .facts { display: grid; gap: .8rem; margin-top: 1.8rem; }
+  .facts div { display: grid; grid-template-columns: 90px 1fr; gap: 1rem; border-bottom: 1px solid var(--rule); padding-bottom: .8rem; }
+  .facts dt { color: var(--green); font-size: .9rem; }
+  .actions { display: flex; flex-wrap: wrap; gap: .7rem; margin-top: 1.8rem; }
+  .hero { border-radius: calc(var(--r) * 1.4); box-shadow: var(--shadow); width: 100%; max-height: 72vh; object-fit: cover; }
+  .others { list-style: none; padding: 0; margin-top: 1rem; display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: .8rem; }
+  .others a { display: grid; padding: 1rem 1.2rem; border-radius: var(--r-sm); background: var(--surface); text-decoration: none; }
+  @media (max-width: 860px) { .loc { grid-template-columns: 1fr; } .hero { max-height: 50vh; } }
+</style>

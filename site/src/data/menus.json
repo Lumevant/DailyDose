@@ -1,0 +1,3141 @@
+{
+  "currency": "EGP",
+  "price_note": "Prices include 14% VAT and are subject to service charge.",
+  "source": "dailydosecoffee.co menu files, read 30 Nov 2026",
+  "branches": [
+    {
+      "id": "abu-tig-marina",
+      "name": "Abu Tig Marina",
+      "area": "El Gouna",
+      "menu_type": "gouna",
+      "maps": "https://maps.app.goo.gl/qZ8e1FSmnMoZ8xxM9",
+      "source_file": "assets/menus/DD-Gouna-Menu.pdf",
+      "sections": [
+        {
+          "section": "signatures.",
+          "note": null,
+          "columns": "hot / iced / blended",
+          "items": [
+            {
+              "name": "Pour Over – V60",
+              "description": null,
+              "price": {
+                "hot": 190,
+                "iced": 190,
+                "blended": null
+              }
+            },
+            {
+              "name": "Espresso",
+              "description": null,
+              "price": {
+                "hot": 115,
+                "iced": null,
+                "blended": null
+              }
+            },
+            {
+              "name": "Americano",
+              "description": null,
+              "price": {
+                "hot": 125,
+                "iced": 125,
+                "blended": null
+              }
+            },
+            {
+              "name": "Macchiato",
+              "description": null,
+              "price": {
+                "hot": 125,
+                "iced": null,
+                "blended": null
+              }
+            },
+            {
+              "name": "Cortado",
+              "description": null,
+              "price": {
+                "hot": 125,
+                "iced": null,
+                "blended": null
+              }
+            },
+            {
+              "name": "Flat White",
+              "description": null,
+              "price": {
+                "hot": 145,
+                "iced": null,
+                "blended": null
+              }
+            },
+            {
+              "name": "Cappuccino",
+              "description": null,
+              "price": {
+                "hot": 150,
+                "iced": null,
+                "blended": null
+              }
+            },
+            {
+              "name": "Latte",
+              "description": null,
+              "price": {
+                "hot": 150,
+                "iced": 150,
+                "blended": 150
+              }
+            },
+            {
+              "name": "Spanish Latte",
+              "description": null,
+              "price": {
+                "hot": 185,
+                "iced": 185,
+                "blended": null
+              }
+            },
+            {
+              "name": "Mocha",
+              "description": null,
+              "price": {
+                "hot": 190,
+                "iced": null,
+                "blended": null
+              }
+            },
+            {
+              "name": "White Mocha",
+              "description": null,
+              "price": {
+                "hot": 190,
+                "iced": 190,
+                "blended": null
+              }
+            },
+            {
+              "name": "Salted Caramel Latte",
+              "description": null,
+              "price": {
+                "hot": 190,
+                "iced": 190,
+                "blended": 190
+              }
+            },
+            {
+              "name": "Salted Vanilla Latte",
+              "description": null,
+              "price": {
+                "hot": 190,
+                "iced": 190,
+                "blended": null
+              }
+            },
+            {
+              "name": "Honey Latte",
+              "description": null,
+              "price": {
+                "hot": 185,
+                "iced": 185,
+                "blended": null
+              }
+            },
+            {
+              "name": "Pistachio Latte",
+              "description": null,
+              "price": {
+                "hot": null,
+                "iced": null,
+                "blended": 210
+              }
+            },
+            {
+              "name": "Banana Latte",
+              "description": null,
+              "price": {
+                "hot": null,
+                "iced": null,
+                "blended": 180
+              }
+            }
+          ]
+        },
+        {
+          "section": "matcha.",
+          "note": null,
+          "columns": "hot / iced / blended",
+          "items": [
+            {
+              "name": "Matcha Latte",
+              "description": null,
+              "price": {
+                "hot": 200,
+                "iced": 200,
+                "blended": null
+              }
+            },
+            {
+              "name": "Spanish Matcha",
+              "description": null,
+              "price": {
+                "hot": 215,
+                "iced": 215,
+                "blended": null
+              }
+            },
+            {
+              "name": "Strawberry Matcha",
+              "description": null,
+              "price": {
+                "hot": null,
+                "iced": 225,
+                "blended": 215
+              }
+            },
+            {
+              "name": "Salted Vanilla Matcha",
+              "description": null,
+              "price": {
+                "hot": null,
+                "iced": 225,
+                "blended": null
+              }
+            },
+            {
+              "name": "White Matcha",
+              "description": null,
+              "price": {
+                "hot": null,
+                "iced": null,
+                "blended": 220
+              }
+            }
+          ]
+        },
+        {
+          "section": "mojitos.",
+          "note": null,
+          "columns": "iced",
+          "items": [
+            {
+              "name": "Classic",
+              "description": null,
+              "price": 160
+            },
+            {
+              "name": "Passion Fruit",
+              "description": null,
+              "price": 190
+            },
+            {
+              "name": "Strawberry",
+              "description": null,
+              "price": 190
+            },
+            {
+              "name": "Lychee",
+              "description": null,
+              "price": 190
+            }
+          ]
+        },
+        {
+          "section": "coolers.",
+          "note": null,
+          "columns": null,
+          "items": [
+            {
+              "name": "Peach Iced Tea (iced)",
+              "description": null,
+              "price": 185
+            },
+            {
+              "name": "Passion Fruit Iced Tea (iced)",
+              "description": null,
+              "price": 185
+            },
+            {
+              "name": "Lemon Iced Tea (iced)",
+              "description": null,
+              "price": 185
+            },
+            {
+              "name": "Mango Passion Smoothie (blended)",
+              "description": null,
+              "price": 200
+            },
+            {
+              "name": "Pink Lemonade (iced)",
+              "description": null,
+              "price": 190
+            },
+            {
+              "name": "Ginger Lemonade (blended)",
+              "description": null,
+              "price": 180
+            },
+            {
+              "name": "Orange Juice (iced)",
+              "description": null,
+              "price": 180
+            }
+          ]
+        },
+        {
+          "section": "canned & bottled.",
+          "note": null,
+          "columns": null,
+          "items": [
+            {
+              "name": "Water",
+              "description": null,
+              "price": 25
+            },
+            {
+              "name": "Soft Drinks",
+              "description": null,
+              "price": 65
+            },
+            {
+              "name": "Red Bull",
+              "description": null,
+              "price": 95
+            }
+          ]
+        },
+        {
+          "section": "add-ons.",
+          "note": null,
+          "columns": null,
+          "items": [
+            {
+              "name": "Espresso Shot",
+              "description": null,
+              "price": 30
+            },
+            {
+              "name": "Syrup",
+              "description": "Vanilla, Caramel, White Chocolate, Salted Caramel, Salted Vanilla, Cinnamon",
+              "price": 35
+            },
+            {
+              "name": "Puree",
+              "description": null,
+              "price": 40
+            },
+            {
+              "name": "Non-Dairy Milk",
+              "description": null,
+              "price": 75
+            }
+          ]
+        },
+        {
+          "section": "morning plates.",
+          "note": "Served until 3 PM, with roasted potatoes & a side salad.",
+          "columns": null,
+          "items": [
+            {
+              "name": "The OG Breakfast",
+              "description": "Two eggs cooked your way with a choice of oriental sausage, cherry tomatoes, mushrooms, and toasted sourdough.",
+              "price": 490
+            },
+            {
+              "name": "Halloumi Omelet",
+              "description": "Three-egg omelet with halloumi cheese and thyme paste, and toasted sourdough.",
+              "price": 340
+            },
+            {
+              "name": "Farmhouse Omelet",
+              "description": "Three-egg omelet with pesto, onions, bell peppers, mushrooms, cherry tomatoes, and toasted sourdough.",
+              "price": 330
+            },
+            {
+              "name": "Eggs Your Way",
+              "description": "Three eggs cooked your way: sunny-side up, scrambled, or omelet, served with toasted sourdough.",
+              "price": 290
+            },
+            {
+              "name": "Truffle Mushroom Omelet",
+              "description": "Three-egg omelet with mushrooms, cheddar, finished with truffle oil, and toasted sourdough.",
+              "price": 380
+            }
+          ]
+        },
+        {
+          "section": "open faced sourdough.",
+          "note": "Served until 3 PM with a side salad. Swap for fries or sweet potato fries +30 EGP.",
+          "columns": null,
+          "items": [
+            {
+              "name": "Avocado Rush",
+              "description": "Fresh avocado with arugula, lemon zest on toasted sourdough.",
+              "price": 270
+            },
+            {
+              "name": "Power Breakfast",
+              "description": "Two eggs cooked your way with smoked salmon, arugula, cream cheese, and avocado on toasted sourdough.",
+              "price": 520
+            },
+            {
+              "name": "Spinach & Goat Cheese Eggs",
+              "description": "Two eggs cooked your way with sautéed spinach, goat cheese, oregano, and chili oil on toasted sourdough.",
+              "price": 390
+            },
+            {
+              "name": "Jalapeño Ricotta & Eggs",
+              "description": "Two eggs cooked your way with ricotta, avocado, jalapeños, and chili oil on toasted sourdough.",
+              "price": 380
+            }
+          ]
+        },
+        {
+          "section": "breakfast wraps.",
+          "note": "Served until 3 PM with a side salad. Swap for fries or sweet potato fries +30 EGP.",
+          "columns": null,
+          "items": [
+            {
+              "name": "Loaded Breakfast Wrap",
+              "description": "Scrambled eggs with cheddar, mozzarella, red beans, roasted bell peppers, avocado, jalapeños and sriracha mayo in a tortilla wrap.",
+              "price": 360
+            },
+            {
+              "name": "Falafel Wrap",
+              "description": "Falafel with lettuce, arugula, carrots, tomatoes, pickles and tahini sauce in a tortilla wrap.",
+              "price": 260
+            }
+          ]
+        },
+        {
+          "section": "toasties.",
+          "note": "Served all day with a side salad. Swap for fries or sweet potato fries +30 EGP.",
+          "columns": null,
+          "items": [
+            {
+              "name": "Turkey & Cheese Toastie",
+              "description": "Smoked turkey, with a melted blend of emmental, mozzarella, and cheddar, and lettuce with honey mustard in toasted sourdough.",
+              "price": 325
+            },
+            {
+              "name": "Hot Honey Halloumi Toastie",
+              "description": "Grilled halloumi, sun-dried tomatoes, arugula with pesto sauce and hot honey in toasted sourdough.",
+              "price": 310
+            },
+            {
+              "name": "Truffle Mushroom Toastie",
+              "description": "Sautéed mushrooms with a melted blend of emmental, mozzarella, and cheddar, finished with a drizzle of truffle oil in toasted sourdough.",
+              "price": 330
+            }
+          ]
+        },
+        {
+          "section": "lunch sandwiches.",
+          "note": "Served after 3 PM with a side salad. Swap for fries or sweet potato fries +30 EGP.",
+          "columns": null,
+          "items": [
+            {
+              "name": "Melted Steak Toastie",
+              "description": "Beef fillet, sautéed onions, bell peppers, with a melted blend of emmental, mozzarella, and cheddar, finished with mayo in toasted sourdough.",
+              "price": 410
+            },
+            {
+              "name": "Chicken Pesto Toastie",
+              "description": "Grilled chicken with pesto, lettuce, with a melted blend of emmental, mozzarella, and cheddar, finished with mayo in toasted sourdough.",
+              "price": 370
+            },
+            {
+              "name": "Grilled Chicken Wrap",
+              "description": "Grilled chicken with spinach, mushrooms, onions, bell peppers, jalapeños, a melted blend of mozzarella, and cheddar, finished with marinara sauce in a tortilla wrap.",
+              "price": 360
+            },
+            {
+              "name": "Chicken Quesadillas",
+              "description": "Grilled chicken breast with bell peppers, sweet corn, onions, jalapeños, and a melted blend of mozzarella, and cheddar in a toasted tortilla.",
+              "price": 360
+            },
+            {
+              "name": "Pulled Beef Sandwich",
+              "description": "Slow-cooked shredded beef with a melted blend of emmental, mozzarella, and cheddar, sautéed mushrooms, onions, fresh cream, mayo and BBQ sauce in toasted ciabatta.",
+              "price": 510
+            },
+            {
+              "name": "Honey Chicken Avocado Sandwich",
+              "description": "Grilled chicken with avocado, lettuce, pickles and honey mustard in toasted ciabatta.",
+              "price": 380
+            }
+          ]
+        },
+        {
+          "section": "burgers.",
+          "note": "Served after 3 PM with a side of fries or sweet potato fries.",
+          "columns": null,
+          "items": [
+            {
+              "name": "The OG Burger",
+              "description": "150g beef patty with lettuce, tomatoes, onions and special sauce.",
+              "price": 450
+            },
+            {
+              "name": "Swiss Mushroom Burger",
+              "description": "150g beef patty with Swiss cheese, fresh mushrooms and mayo.",
+              "price": 520
+            }
+          ]
+        },
+        {
+          "section": "bagels.",
+          "note": "Served all day with a side salad. Swap for fries or sweet potato fries +30 EGP.",
+          "columns": null,
+          "items": [
+            {
+              "name": "Two Cheese Pesto Bagel",
+              "description": "Grilled halloumi, mozzarella cheese, tomatoes, lettuce, olives with pesto sauce.",
+              "price": 370
+            },
+            {
+              "name": "Brekkie Burger Bagel",
+              "description": "Beef patty, melted cheddar, lettuce and a sunny side up egg with sriracha mayo.",
+              "price": 470
+            },
+            {
+              "name": "Turkey & Cheese Bagel",
+              "description": "Smoked turkey, emmental cheese, lettuce and pickles with our signature Daily Dose sauce.",
+              "price": 380
+            },
+            {
+              "name": "Smoked Salmon Bagel",
+              "description": "Smoked salmon with cream cheese, capers and arugula and pickled onion.",
+              "price": 490
+            },
+            {
+              "name": "Roast Beef Bagel",
+              "description": "Roast beef, caramelized onions, emmental cheese, mixed greens and pickles with truffle mayo.",
+              "price": 390
+            }
+          ]
+        },
+        {
+          "section": "salads.",
+          "note": "Served all day.",
+          "columns": null,
+          "items": [
+            {
+              "name": "High Protein Salad",
+              "description": "Quinoa with grilled chicken breast, hard-boiled egg, avocado, lettuce, sweet corn, cherry tomatoes, caramelized almonds, and honey mustard dressing.",
+              "price": 440
+            },
+            {
+              "name": "Loaded House Salad",
+              "description": "Grilled chicken breast with avocado, fusilli pasta, crispy tortilla strips, lettuce, arugula, shredded carrots, olives, cherry tomatoes, buffalo mozzarella, sweet corn, and lemon mayo dressing.",
+              "price": 420
+            },
+            {
+              "name": "Quinoa House Salad",
+              "description": "Quinoa with lettuce, arugula, cherry tomatoes, orange segments, apple slices, roasted almonds, pomegranate seeds, and house-made orange mustard dressing.",
+              "price": 360
+            },
+            {
+              "name": "Goat Cheese & Beetroot Salad",
+              "description": "Beetroot with goat cheese, orange segments, lettuce, cranberries, seasonal strawberries, caramelized almonds, a drizzle of honey, and honey balsamic dressing.",
+              "price": 340
+            }
+          ]
+        },
+        {
+          "section": "fries.",
+          "note": null,
+          "columns": null,
+          "items": [
+            {
+              "name": "French Fries",
+              "description": null,
+              "price": 100
+            },
+            {
+              "name": "Sweet Potato Fries",
+              "description": null,
+              "price": 110
+            }
+          ]
+        },
+        {
+          "section": "pancakes.",
+          "note": "Served all day.",
+          "columns": null,
+          "items": [
+            {
+              "name": "Chocolate & Banana Pancake",
+              "description": null,
+              "price": 310
+            },
+            {
+              "name": "Maple Butter Pancake",
+              "description": null,
+              "price": 280
+            }
+          ]
+        },
+        {
+          "section": "french toast.",
+          "note": "Served after 3 PM.",
+          "columns": null,
+          "items": [
+            {
+              "name": "Nutella French Toast",
+              "description": null,
+              "price": 290
+            },
+            {
+              "name": "Pistachio French Toast",
+              "description": null,
+              "price": 340
+            },
+            {
+              "name": "Maple French Toast",
+              "description": null,
+              "price": 270
+            }
+          ]
+        },
+        {
+          "section": "wholesome bowls.",
+          "note": "Served all day.",
+          "columns": null,
+          "items": [
+            {
+              "name": "Honey Granola",
+              "description": "Yogurt with granola, honey, banana slices, cranberries, peanut butter & caramelized almonds.",
+              "price": 310
+            },
+            {
+              "name": "Seasonal Granola",
+              "description": "Yogurt with granola, honey, chia seeds & seasonal fruits.",
+              "price": 290
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mivida",
+      "name": "Mivida",
+      "area": "New Cairo",
+      "menu_type": "cairo",
+      "maps": "https://maps.app.goo.gl/QeWSwuphXJHVDeLS9",
+      "source_file": "assets/menus/DD-Cairo-Menu.pdf",
+      "sections": [
+        {
+          "section": "signatures.",
+          "note": null,
+          "columns": "hot / iced / blended",
+          "items": [
+            {
+              "name": "Pour Over – V60",
+              "description": null,
+              "price": {
+                "hot": 170,
+                "iced": 170,
+                "blended": null
+              }
+            },
+            {
+              "name": "Espresso",
+              "description": null,
+              "price": {
+                "hot": 100,
+                "iced": null,
+                "blended": null
+              }
+            },
+            {
+              "name": "Americano",
+              "description": null,
+              "price": {
+                "hot": 110,
+                "iced": 110,
+                "blended": null
+              }
+            },
+            {
+              "name": "Macchiato",
+              "description": null,
+              "price": {
+                "hot": 110,
+                "iced": null,
+                "blended": null
+              }
+            },
+            {
+              "name": "Cortado",
+              "description": null,
+              "price": {
+                "hot": 110,
+                "iced": null,
+                "blended": null
+              }
+            },
+            {
+              "name": "Flat White",
+              "description": null,
+              "price": {
+                "hot": 130,
+                "iced": null,
+                "blended": null
+              }
+            },
+            {
+              "name": "Cappuccino",
+              "description": null,
+              "price": {
+                "hot": 135,
+                "iced": null,
+                "blended": null
+              }
+            },
+            {
+              "name": "Latte",
+              "description": null,
+              "price": {
+                "hot": 135,
+                "iced": 135,
+                "blended": 135
+              }
+            },
+            {
+              "name": "Spanish Latte",
+              "description": null,
+              "price": {
+                "hot": 165,
+                "iced": 165,
+                "blended": null
+              }
+            },
+            {
+              "name": "Mocha",
+              "description": null,
+              "price": {
+                "hot": 170,
+                "iced": null,
+                "blended": null
+              }
+            },
+            {
+              "name": "White Mocha",
+              "description": null,
+              "price": {
+                "hot": 170,
+                "iced": 170,
+                "blended": null
+              }
+            },
+            {
+              "name": "Salted Caramel Latte",
+              "description": null,
+              "price": {
+                "hot": 170,
+                "iced": 170,
+                "blended": 170
+              }
+            },
+            {
+              "name": "Salted Vanilla Latte",
+              "description": null,
+              "price": {
+                "hot": 170,
+                "iced": 170,
+                "blended": null
+              }
+            },
+            {
+              "name": "Honey Latte",
+              "description": null,
+              "price": {
+                "hot": 165,
+                "iced": 165,
+                "blended": null
+              }
+            },
+            {
+              "name": "Pistachio Latte",
+              "description": null,
+              "price": {
+                "hot": null,
+                "iced": null,
+                "blended": 190
+              }
+            },
+            {
+              "name": "Banana Latte",
+              "description": null,
+              "price": {
+                "hot": null,
+                "iced": null,
+                "blended": 160
+              }
+            }
+          ]
+        },
+        {
+          "section": "matcha.",
+          "note": null,
+          "columns": "hot / iced / blended",
+          "items": [
+            {
+              "name": "Matcha Latte",
+              "description": null,
+              "price": {
+                "hot": 180,
+                "iced": 180,
+                "blended": null
+              }
+            },
+            {
+              "name": "Spanish Matcha",
+              "description": null,
+              "price": {
+                "hot": 195,
+                "iced": 195,
+                "blended": null
+              }
+            },
+            {
+              "name": "Strawberry Matcha",
+              "description": null,
+              "price": {
+                "hot": null,
+                "iced": 210,
+                "blended": 210
+              }
+            },
+            {
+              "name": "Salted Vanilla Matcha",
+              "description": null,
+              "price": {
+                "hot": null,
+                "iced": 200,
+                "blended": null
+              }
+            },
+            {
+              "name": "White Matcha",
+              "description": null,
+              "price": {
+                "hot": null,
+                "iced": null,
+                "blended": 200
+              }
+            }
+          ]
+        },
+        {
+          "section": "mojitos.",
+          "note": null,
+          "columns": "iced",
+          "items": [
+            {
+              "name": "Classic",
+              "description": null,
+              "price": 145
+            },
+            {
+              "name": "Passion Fruit",
+              "description": null,
+              "price": 170
+            },
+            {
+              "name": "Strawberry",
+              "description": null,
+              "price": 170
+            },
+            {
+              "name": "Lychee",
+              "description": null,
+              "price": 170
+            }
+          ]
+        },
+        {
+          "section": "coolers.",
+          "note": null,
+          "columns": null,
+          "items": [
+            {
+              "name": "Peach Iced Tea (iced)",
+              "description": null,
+              "price": 165
+            },
+            {
+              "name": "Passion Fruit Iced Tea (iced)",
+              "description": null,
+              "price": 165
+            },
+            {
+              "name": "Lemon Iced Tea (iced)",
+              "description": null,
+              "price": 165
+            },
+            {
+              "name": "Mango Passion Smoothie (blended)",
+              "description": null,
+              "price": 185
+            },
+            {
+              "name": "Pink Lemonade (iced)",
+              "description": null,
+              "price": 170
+            },
+            {
+              "name": "Ginger Lemonade (blended)",
+              "description": null,
+              "price": 160
+            },
+            {
+              "name": "Orange Juice (iced)",
+              "description": null,
+              "price": 160
+            }
+          ]
+        },
+        {
+          "section": "canned & bottled.",
+          "note": null,
+          "columns": null,
+          "items": [
+            {
+              "name": "Water",
+              "description": null,
+              "price": 25
+            },
+            {
+              "name": "Soft Drinks",
+              "description": null,
+              "price": 65
+            },
+            {
+              "name": "Red Bull",
+              "description": null,
+              "price": 95
+            }
+          ]
+        },
+        {
+          "section": "add-ons.",
+          "note": null,
+          "columns": null,
+          "items": [
+            {
+              "name": "Espresso Shot",
+              "description": null,
+              "price": 30
+            },
+            {
+              "name": "Syrup",
+              "description": "Vanilla, Caramel, White Chocolate, Salted Caramel, Salted Vanilla, Cinnamon",
+              "price": 35
+            },
+            {
+              "name": "Puree",
+              "description": null,
+              "price": 40
+            },
+            {
+              "name": "Non-Dairy Milk",
+              "description": null,
+              "price": 45
+            }
+          ]
+        },
+        {
+          "section": "morning plates.",
+          "note": "Served until 3 PM, with roasted potatoes & a side salad.",
+          "columns": null,
+          "items": [
+            {
+              "name": "The OG Breakfast",
+              "description": "Two eggs cooked your way with a choice of oriental sausage, cherry tomatoes, mushrooms, and toasted sourdough.",
+              "price": 460
+            },
+            {
+              "name": "Halloumi Omelet",
+              "description": "Three-egg omelet with halloumi cheese and thyme paste, and toasted sourdough.",
+              "price": 300
+            },
+            {
+              "name": "Farmhouse Omelet",
+              "description": "Three-egg omelet with pesto, onions, bell peppers, mushrooms, cherry tomatoes, and toasted sourdough.",
+              "price": 290
+            },
+            {
+              "name": "Eggs Your Way",
+              "description": "Three eggs cooked your way: sunny-side up, scrambled, or omelet, served with toasted sourdough.",
+              "price": 260
+            },
+            {
+              "name": "Truffle Mushroom Omelet",
+              "description": "Three-egg omelet with mushrooms, cheddar, finished with truffle oil, and toasted sourdough.",
+              "price": 340
+            },
+            {
+              "name": "Salmon Benedict",
+              "description": "Two poached eggs with smoked salmon, avocado spread, and hollandaise sauce on a toasted English muffin.",
+              "price": 480
+            }
+          ]
+        },
+        {
+          "section": "open faced sourdough.",
+          "note": "Served until 3 PM with a side salad. Swap for fries or sweet potato fries +30 EGP.",
+          "columns": null,
+          "items": [
+            {
+              "name": "Avocado Rush",
+              "description": "Fresh avocado with arugula, lemon zest on toasted sourdough.",
+              "price": 240
+            },
+            {
+              "name": "Power Breakfast",
+              "description": "Two eggs cooked your way with smoked salmon, arugula, cream cheese, and avocado on toasted sourdough.",
+              "price": 495
+            },
+            {
+              "name": "Spinach & Goat Cheese Eggs",
+              "description": "Two eggs cooked your way with sautéed spinach, goat cheese, oregano, and chili oil on toasted sourdough.",
+              "price": 360
+            },
+            {
+              "name": "Jalapeño Ricotta & Eggs",
+              "description": "Two eggs cooked your way with ricotta, avocado, jalapeños, and chili oil on toasted sourdough.",
+              "price": 350
+            }
+          ]
+        },
+        {
+          "section": "breakfast wraps.",
+          "note": "Served until 3 PM with a side salad. Swap for fries or sweet potato fries +30 EGP.",
+          "columns": null,
+          "items": [
+            {
+              "name": "Loaded Breakfast Wrap",
+              "description": "Scrambled eggs with cheddar, mozzarella, red beans, roasted bell peppers, avocado, jalapeños and sriracha mayo in a tortilla wrap.",
+              "price": 320
+            },
+            {
+              "name": "Falafel Wrap",
+              "description": "Falafel with lettuce, arugula, carrots, tomatoes, pickles and tahini sauce in a tortilla wrap.",
+              "price": 240
+            }
+          ]
+        },
+        {
+          "section": "toasties.",
+          "note": "Served all day with a side salad. Swap for fries or sweet potato fries +30 EGP.",
+          "columns": null,
+          "items": [
+            {
+              "name": "Turkey & Cheese Toastie",
+              "description": "Smoked turkey, with a melted blend of emmental, mozzarella, and cheddar, and lettuce with honey mustard in toasted sourdough.",
+              "price": 290
+            },
+            {
+              "name": "Hot Honey Halloumi Toastie",
+              "description": "Grilled halloumi, sun-dried tomatoes, arugula with pesto sauce and hot honey in toasted sourdough.",
+              "price": 275
+            },
+            {
+              "name": "Truffle Mushroom Toastie",
+              "description": "Sautéed mushrooms with a melted blend of emmental, mozzarella, and cheddar, finished with a drizzle of truffle oil in toasted sourdough.",
+              "price": 300
+            }
+          ]
+        },
+        {
+          "section": "lunch sandwiches.",
+          "note": "Served after 3 PM with a side salad. Swap for fries or sweet potato fries +30 EGP.",
+          "columns": null,
+          "items": [
+            {
+              "name": "Melted Steak Toastie",
+              "description": "Beef fillet, sautéed onions, bell peppers, with a melted blend of emmental, mozzarella, and cheddar, finished with mayo in toasted sourdough.",
+              "price": 390
+            },
+            {
+              "name": "Chicken Pesto Toastie",
+              "description": "Grilled chicken with pesto, lettuce, with a melted blend of emmental, mozzarella, and cheddar, finished with mayo in toasted sourdough.",
+              "price": 350
+            },
+            {
+              "name": "Grilled Chicken Wrap",
+              "description": "Grilled chicken with spinach, mushrooms, onions, bell peppers, jalapeños, a melted blend of mozzarella, and cheddar, finished with marinara sauce in a tortilla wrap.",
+              "price": 340
+            },
+            {
+              "name": "Chicken Quesadillas",
+              "description": "Grilled chicken breast with bell peppers, sweet corn, onions, jalapeños, and a melted blend of mozzarella, and cheddar in a toasted tortilla.",
+              "price": 340
+            },
+            {
+              "name": "Pulled Beef Sandwich",
+              "description": "Slow-cooked shredded beef with a melted blend of emmental, mozzarella, and cheddar, sautéed mushrooms, onions, fresh cream, mayo and BBQ sauce in toasted ciabatta.",
+              "price": 490
+            },
+            {
+              "name": "Honey Chicken Avocado Sandwich",
+              "description": "Grilled chicken with avocado, lettuce, pickles and honey mustard in toasted ciabatta.",
+              "price": 360
+            }
+          ]
+        },
+        {
+          "section": "burgers.",
+          "note": "Served after 3 PM with a side of fries or sweet potato fries.",
+          "columns": null,
+          "items": [
+            {
+              "name": "The OG Burger",
+              "description": "150g beef patty with lettuce, tomatoes, onions and special sauce.",
+              "price": 420
+            },
+            {
+              "name": "Swiss Mushroom Burger",
+              "description": "150g beef patty with Swiss cheese, fresh mushrooms and mayo.",
+              "price": 490
+            }
+          ]
+        },
+        {
+          "section": "bagels.",
+          "note": "Served all day with a side salad. Swap for fries or sweet potato fries +30 EGP.",
+          "columns": null,
+          "items": [
+            {
+              "name": "Two Cheese Pesto Bagel",
+              "description": "Grilled halloumi, mozzarella cheese, tomatoes, lettuce, olives with pesto sauce.",
+              "price": 330
+            },
+            {
+              "name": "Brekkie Burger Bagel",
+              "description": "Beef patty, melted cheddar, lettuce and a sunny side up egg with sriracha mayo.",
+              "price": 450
+            },
+            {
+              "name": "Turkey & Cheese Bagel",
+              "description": "Smoked turkey, emmental cheese, lettuce and pickles with our signature Daily Dose sauce.",
+              "price": 340
+            },
+            {
+              "name": "Smoked Salmon Bagel",
+              "description": "Smoked salmon with cream cheese, capers and arugula and pickled onion.",
+              "price": 460
+            },
+            {
+              "name": "Roast Beef Bagel",
+              "description": "Roast beef, caramelized onions, emmental cheese, mixed greens and pickles with truffle mayo.",
+              "price": 360
+            }
+          ]
+        },
+        {
+          "section": "salads.",
+          "note": "Served all day.",
+          "columns": null,
+          "items": [
+            {
+              "name": "High Protein Salad",
+              "description": "Quinoa with grilled chicken breast, hard-boiled egg, avocado, lettuce, sweet corn, cherry tomatoes, caramelized almonds, and honey mustard dressing.",
+              "price": 420
+            },
+            {
+              "name": "Loaded House Salad",
+              "description": "Grilled chicken breast with avocado, fusilli pasta, crispy tortilla strips, lettuce, arugula, shredded carrots, olives, cherry tomatoes, buffalo mozzarella, sweet corn, and lemon mayo dressing.",
+              "price": 400
+            },
+            {
+              "name": "Quinoa House Salad",
+              "description": "Quinoa with lettuce, arugula, cherry tomatoes, orange segments, apple slices, roasted almonds, pomegranate seeds, and house-made orange mustard dressing.",
+              "price": 340
+            },
+            {
+              "name": "Goat Cheese & Beetroot Salad",
+              "description": "Beetroot with goat cheese, orange segments, lettuce, cranberries, seasonal strawberries, caramelized almonds, a drizzle of honey, and honey balsamic dressing.",
+              "price": 320
+            }
+          ]
+        },
+        {
+          "section": "fries.",
+          "note": null,
+          "columns": null,
+          "items": [
+            {
+              "name": "French Fries",
+              "description": null,
+              "price": 90
+            },
+            {
+              "name": "Sweet Potato Fries",
+              "description": null,
+              "price": 100
+            }
+          ]
+        },
+        {
+          "section": "pancakes.",
+          "note": "Served all day.",
+          "columns": null,
+          "items": [
+            {
+              "name": "Chocolate & Banana Pancake",
+              "description": null,
+              "price": 280
+            },
+            {
+              "name": "Maple Butter Pancake",
+              "description": null,
+              "price": 250
+            }
+          ]
+        },
+        {
+          "section": "french toast.",
+          "note": null,
+          "columns": null,
+          "items": [
+            {
+              "name": "Nutella French Toast",
+              "description": null,
+              "price": 260
+            },
+            {
+              "name": "Pistachio French Toast",
+              "description": null,
+              "price": 300
+            },
+            {
+              "name": "Maple French Toast",
+              "description": null,
+              "price": 240
+            }
+          ]
+        },
+        {
+          "section": "wholesome bowls.",
+          "note": null,
+          "columns": null,
+          "items": [
+            {
+              "name": "Honey Granola",
+              "description": "Yogurt with granola, honey, banana slices, cranberries, peanut butter & caramelized almonds.",
+              "price": 275
+            },
+            {
+              "name": "Seasonal Granola",
+              "description": "Yogurt with granola, honey, chia seeds & seasonal fruits.",
+              "price": 260
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-driive",
+      "name": "The Driive",
+      "area": "New Cairo",
+      "menu_type": "kiosk",
+      "maps": "https://maps.app.goo.gl/uTDzv42kKGwhGaCH8",
+      "source_file": "assets/menus/DD-Driive-OWest-Menu.jpeg",
+      "sections": [
+        {
+          "section": "coffee prepared in your method of choice",
+          "note": null,
+          "columns": null,
+          "items": [
+            {
+              "name": "V60",
+              "description": null,
+              "price": 125
+            },
+            {
+              "name": "French Press",
+              "description": null,
+              "price": 125
+            }
+          ]
+        },
+        {
+          "section": "espresso based",
+          "note": "Extras: non-dairy milk +45 · syrup +35 · extra shot +25",
+          "columns": null,
+          "items": [
+            {
+              "name": "Regular",
+              "description": null,
+              "price": 80
+            },
+            {
+              "name": "Doppio",
+              "description": null,
+              "price": 100
+            },
+            {
+              "name": "Macchiato",
+              "description": null,
+              "price": {
+                "sizes": [
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "name": "Long Black",
+              "description": null,
+              "price": {
+                "sizes": [
+                  80,
+                  100
+                ]
+              }
+            },
+            {
+              "name": "Cortado",
+              "description": null,
+              "price": 90
+            },
+            {
+              "name": "Flat White",
+              "description": null,
+              "price": 110
+            },
+            {
+              "name": "Cappuccino",
+              "description": null,
+              "price": {
+                "sizes": [
+                  110,
+                  125,
+                  140
+                ]
+              }
+            },
+            {
+              "name": "Caffe Latte",
+              "description": null,
+              "price": {
+                "sizes": [
+                  110,
+                  125,
+                  140
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "section": "hot signatures",
+          "note": null,
+          "columns": null,
+          "items": [
+            {
+              "name": "Caramel Macchiato",
+              "description": null,
+              "price": {
+                "sizes": [
+                  140,
+                  155,
+                  170
+                ]
+              }
+            },
+            {
+              "name": "Spanish Latte",
+              "description": null,
+              "price": {
+                "sizes": [
+                  125,
+                  140,
+                  155
+                ]
+              }
+            },
+            {
+              "name": "Honey Latte",
+              "description": null,
+              "price": {
+                "sizes": [
+                  120,
+                  135,
+                  150
+                ]
+              }
+            },
+            {
+              "name": "Toffee Nut Coffee",
+              "description": null,
+              "price": {
+                "sizes": [
+                  140,
+                  155,
+                  170
+                ]
+              }
+            },
+            {
+              "name": "Salted Caramel Latte",
+              "description": null,
+              "price": {
+                "sizes": [
+                  120,
+                  135,
+                  150
+                ]
+              }
+            },
+            {
+              "name": "Salted Vanilla Latte",
+              "description": null,
+              "price": {
+                "sizes": [
+                  120,
+                  135,
+                  150
+                ]
+              }
+            },
+            {
+              "name": "White Mocha",
+              "description": null,
+              "price": {
+                "sizes": [
+                  135,
+                  155,
+                  175
+                ]
+              }
+            },
+            {
+              "name": "Cafe Mocha",
+              "description": null,
+              "price": {
+                "sizes": [
+                  130,
+                  150,
+                  170
+                ]
+              }
+            },
+            {
+              "name": "Pistachio Latte",
+              "description": null,
+              "price": {
+                "sizes": [
+                  160,
+                  180,
+                  200
+                ]
+              }
+            },
+            {
+              "name": "Hot Matcha",
+              "description": null,
+              "price": {
+                "sizes": [
+                  120,
+                  135,
+                  150
+                ]
+              }
+            },
+            {
+              "name": "Hot Chocolate",
+              "description": null,
+              "price": {
+                "sizes": [
+                  140,
+                  155
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "section": "hot tea",
+          "note": null,
+          "columns": null,
+          "items": [
+            {
+              "name": "Black Tea",
+              "description": null,
+              "price": 65
+            },
+            {
+              "name": "Green Tea",
+              "description": null,
+              "price": 65
+            },
+            {
+              "name": "Earl Grey",
+              "description": null,
+              "price": 65
+            }
+          ]
+        },
+        {
+          "section": "cold signatures",
+          "note": null,
+          "columns": null,
+          "items": [
+            {
+              "name": "Iced Latte",
+              "description": null,
+              "price": 125
+            },
+            {
+              "name": "Iced Mocha Latte",
+              "description": null,
+              "price": 160
+            },
+            {
+              "name": "Iced Toffee Nut Latte",
+              "description": null,
+              "price": 160
+            },
+            {
+              "name": "Iced White Mocha Latte",
+              "description": null,
+              "price": 160
+            },
+            {
+              "name": "Iced Honey Latte",
+              "description": null,
+              "price": 160
+            },
+            {
+              "name": "Iced Spanish Latte",
+              "description": null,
+              "price": 140
+            },
+            {
+              "name": "Salted Vanilla Latte",
+              "description": null,
+              "price": 160
+            },
+            {
+              "name": "Blended Iced Coffee",
+              "description": null,
+              "price": 135
+            },
+            {
+              "name": "Caramel Iced Coffee",
+              "description": null,
+              "price": 145
+            },
+            {
+              "name": "Fresh Banana Iced Coffee",
+              "description": null,
+              "price": 145
+            },
+            {
+              "name": "Salted Caramel Iced Coffee",
+              "description": null,
+              "price": 145
+            },
+            {
+              "name": "Toffee Nut Iced Coffee",
+              "description": null,
+              "price": 150
+            },
+            {
+              "name": "Pistachio Iced Coffee",
+              "description": null,
+              "price": 180
+            },
+            {
+              "name": "White Mocha Iced Coffee",
+              "description": null,
+              "price": 160
+            },
+            {
+              "name": "Cold Brew",
+              "description": null,
+              "price": 145
+            }
+          ]
+        },
+        {
+          "section": "matcha",
+          "note": null,
+          "columns": "hot / iced / blended",
+          "items": [
+            {
+              "name": "Matcha Latte",
+              "description": null,
+              "price": {
+                "hot": 165,
+                "iced": 165,
+                "blended": null
+              }
+            },
+            {
+              "name": "Spanish Matcha",
+              "description": null,
+              "price": {
+                "hot": 180,
+                "iced": 180,
+                "blended": null
+              }
+            },
+            {
+              "name": "Strawberry Matcha",
+              "description": null,
+              "price": {
+                "hot": null,
+                "iced": 195,
+                "blended": 185
+              }
+            },
+            {
+              "name": "Salted Vanilla Matcha",
+              "description": null,
+              "price": {
+                "hot": null,
+                "iced": 190,
+                "blended": null
+              }
+            },
+            {
+              "name": "White Matcha",
+              "description": null,
+              "price": {
+                "hot": null,
+                "iced": null,
+                "blended": 175
+              }
+            }
+          ]
+        },
+        {
+          "section": "special drinks with ceremonial matcha",
+          "note": null,
+          "columns": "hot / iced / blended",
+          "items": [
+            {
+              "name": "Banana Bread Matcha",
+              "description": null,
+              "price": {
+                "hot": null,
+                "iced": null,
+                "blended": 185
+              }
+            },
+            {
+              "name": "Cinnamon Matcha",
+              "description": null,
+              "price": {
+                "hot": 185,
+                "iced": 185,
+                "blended": null
+              }
+            },
+            {
+              "name": "Mixed Berries Matcha",
+              "description": null,
+              "price": {
+                "hot": null,
+                "iced": null,
+                "blended": 185
+              }
+            }
+          ]
+        },
+        {
+          "section": "fresh juices",
+          "note": "Ask about our seasonal juices.",
+          "columns": null,
+          "items": [
+            {
+              "name": "Orange Juice",
+              "description": null,
+              "price": 115
+            },
+            {
+              "name": "Lemonade Juice",
+              "description": null,
+              "price": 100
+            },
+            {
+              "name": "Minted Lemon Juice",
+              "description": null,
+              "price": 110
+            },
+            {
+              "name": "Ginger Lemon Juice",
+              "description": null,
+              "price": 115
+            },
+            {
+              "name": "Pink Lemonade",
+              "description": null,
+              "price": 130
+            },
+            {
+              "name": "Peach Ice Tea",
+              "description": null,
+              "price": 135
+            }
+          ]
+        },
+        {
+          "section": "smoothies",
+          "note": null,
+          "columns": null,
+          "items": [
+            {
+              "name": "Strawberry",
+              "description": null,
+              "price": 110
+            },
+            {
+              "name": "Mango",
+              "description": null,
+              "price": 110
+            },
+            {
+              "name": "Sunrise Sunset",
+              "description": null,
+              "price": 120
+            },
+            {
+              "name": "Ginger Banana Mango",
+              "description": null,
+              "price": 115
+            },
+            {
+              "name": "Pina Colada",
+              "description": null,
+              "price": 160
+            },
+            {
+              "name": "Mango Passion",
+              "description": null,
+              "price": 125
+            },
+            {
+              "name": "Power Boost",
+              "description": "Granola, almond, banana & peanut butter.",
+              "price": 145
+            }
+          ]
+        },
+        {
+          "section": "mojitos",
+          "note": null,
+          "columns": null,
+          "items": [
+            {
+              "name": "Classic Mojito",
+              "description": null,
+              "price": 170
+            },
+            {
+              "name": "Passion Fruit Mojito",
+              "description": null,
+              "price": 195
+            },
+            {
+              "name": "Blue Curacao Mojito",
+              "description": null,
+              "price": 195
+            },
+            {
+              "name": "Cranberry Mojito",
+              "description": null,
+              "price": 195
+            },
+            {
+              "name": "Blueberry Mojito",
+              "description": null,
+              "price": 195
+            }
+          ]
+        },
+        {
+          "section": "shakes",
+          "note": null,
+          "columns": null,
+          "items": [
+            {
+              "name": "Chocolate Shake",
+              "description": null,
+              "price": 150
+            },
+            {
+              "name": "Vanilla Shake",
+              "description": null,
+              "price": 150
+            },
+            {
+              "name": "Strawberry Shake",
+              "description": null,
+              "price": 150
+            },
+            {
+              "name": "Mango Shake",
+              "description": null,
+              "price": 150
+            },
+            {
+              "name": "Oreo Shake",
+              "description": null,
+              "price": 150
+            },
+            {
+              "name": "Blueberry Shake",
+              "description": null,
+              "price": 150
+            }
+          ]
+        },
+        {
+          "section": "canned & bottled beverages",
+          "note": null,
+          "columns": null,
+          "items": [
+            {
+              "name": "Water",
+              "description": null,
+              "price": 25
+            },
+            {
+              "name": "Sparkling Water",
+              "description": null,
+              "price": 60
+            },
+            {
+              "name": "Soft Drinks",
+              "description": null,
+              "price": 45
+            },
+            {
+              "name": "Red Bull",
+              "description": null,
+              "price": 75
+            }
+          ]
+        },
+        {
+          "section": "winter drinks",
+          "note": null,
+          "columns": null,
+          "items": [
+            {
+              "name": "Maple Pecan Latte",
+              "description": null,
+              "price": 180
+            },
+            {
+              "name": "Raspberry Hot Chocolate",
+              "description": null,
+              "price": 180
+            },
+            {
+              "name": "Cinnamon Hot Chocolate",
+              "description": null,
+              "price": 200
+            }
+          ]
+        },
+        {
+          "section": "bagels",
+          "note": null,
+          "columns": null,
+          "items": [
+            {
+              "name": "Salmon Cream Cheese (brown bagel)",
+              "description": "Smoked salmon, cream cheese, baby rocca, capers, lettuce.",
+              "price": 275
+            },
+            {
+              "name": "Turkey & Cheese (white bagel)",
+              "description": "Smoked turkey, cheddar cheese, lettuce, pickles, cocktail sauce.",
+              "price": 220
+            }
+          ]
+        },
+        {
+          "section": "toasted sandwiches",
+          "note": null,
+          "columns": null,
+          "items": [
+            {
+              "name": "Two Cheese Pesto (ciabatta)",
+              "description": "Grilled halloumi, emmental cheese, pesto, tomato, lettuce, olives.",
+              "price": 230
+            },
+            {
+              "name": "Chicken Pesto Sandwich (ciabatta)",
+              "description": "Grilled chicken breast, emmental cheese, pesto, mayonnaise, lettuce.",
+              "price": 260
+            },
+            {
+              "name": "Chicken BBQ (ciabatta)",
+              "description": "Grilled chicken breast, emmental cheese, onions, bell pepper, mushroom, corn, BBQ sauce and mayo.",
+              "price": 270
+            }
+          ]
+        },
+        {
+          "section": "salads",
+          "note": null,
+          "columns": null,
+          "items": [
+            {
+              "name": "Loaded House Salad",
+              "description": "Grilled chicken breast, fusilli pasta, crispy tortilla, lettuce, rocket leaves, shredded carrots, olives, cherry tomatoes, corn, buffalo mozzarella, lemon mayo.",
+              "price": 260
+            },
+            {
+              "name": "High Protein Salad",
+              "description": "Quinoa, grilled chicken breast, hard boiled egg, lettuce, sweet corn, cherry tomatoes, shredded carrots, caramelized almond, honey mustard dressing.",
+              "price": 296,
+              "needs_check": true
+            },
+            {
+              "name": "Quinoa House Salad",
+              "description": "Quinoa, lettuce, baby rocca, cherry tomato, orange, apple, almond, pomegranate, orange mustard dressing.",
+              "price": 240
+            }
+          ]
+        },
+        {
+          "section": "wholesome bowls",
+          "note": null,
+          "columns": null,
+          "items": [
+            {
+              "name": "Honey Granola",
+              "description": "Greek yogurt, granola, honey, banana, peanut butter, caramelized almonds.",
+              "price": 171,
+              "needs_check": true
+            },
+            {
+              "name": "Seasonal Granola",
+              "description": "Granola, yogurt, chia seeds, with seasonal fruit.",
+              "price": 182,
+              "needs_check": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "o-west",
+      "name": "O West",
+      "area": "6th of October",
+      "menu_type": "kiosk",
+      "maps": "https://maps.app.goo.gl/LSo5REE3WjPdb9Bv6",
+      "source_file": "assets/menus/DD-Driive-OWest-Menu.jpeg",
+      "sections": [
+        {
+          "section": "coffee prepared in your method of choice",
+          "note": null,
+          "columns": null,
+          "items": [
+            {
+              "name": "V60",
+              "description": null,
+              "price": 125
+            },
+            {
+              "name": "French Press",
+              "description": null,
+              "price": 125
+            }
+          ]
+        },
+        {
+          "section": "espresso based",
+          "note": "Extras: non-dairy milk +45 · syrup +35 · extra shot +25",
+          "columns": null,
+          "items": [
+            {
+              "name": "Regular",
+              "description": null,
+              "price": 80
+            },
+            {
+              "name": "Doppio",
+              "description": null,
+              "price": 100
+            },
+            {
+              "name": "Macchiato",
+              "description": null,
+              "price": {
+                "sizes": [
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "name": "Long Black",
+              "description": null,
+              "price": {
+                "sizes": [
+                  80,
+                  100
+                ]
+              }
+            },
+            {
+              "name": "Cortado",
+              "description": null,
+              "price": 90
+            },
+            {
+              "name": "Flat White",
+              "description": null,
+              "price": 110
+            },
+            {
+              "name": "Cappuccino",
+              "description": null,
+              "price": {
+                "sizes": [
+                  110,
+                  125,
+                  140
+                ]
+              }
+            },
+            {
+              "name": "Caffe Latte",
+              "description": null,
+              "price": {
+                "sizes": [
+                  110,
+                  125,
+                  140
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "section": "hot signatures",
+          "note": null,
+          "columns": null,
+          "items": [
+            {
+              "name": "Caramel Macchiato",
+              "description": null,
+              "price": {
+                "sizes": [
+                  140,
+                  155,
+                  170
+                ]
+              }
+            },
+            {
+              "name": "Spanish Latte",
+              "description": null,
+              "price": {
+                "sizes": [
+                  125,
+                  140,
+                  155
+                ]
+              }
+            },
+            {
+              "name": "Honey Latte",
+              "description": null,
+              "price": {
+                "sizes": [
+                  120,
+                  135,
+                  150
+                ]
+              }
+            },
+            {
+              "name": "Toffee Nut Coffee",
+              "description": null,
+              "price": {
+                "sizes": [
+                  140,
+                  155,
+                  170
+                ]
+              }
+            },
+            {
+              "name": "Salted Caramel Latte",
+              "description": null,
+              "price": {
+                "sizes": [
+                  120,
+                  135,
+                  150
+                ]
+              }
+            },
+            {
+              "name": "Salted Vanilla Latte",
+              "description": null,
+              "price": {
+                "sizes": [
+                  120,
+                  135,
+                  150
+                ]
+              }
+            },
+            {
+              "name": "White Mocha",
+              "description": null,
+              "price": {
+                "sizes": [
+                  135,
+                  155,
+                  175
+                ]
+              }
+            },
+            {
+              "name": "Cafe Mocha",
+              "description": null,
+              "price": {
+                "sizes": [
+                  130,
+                  150,
+                  170
+                ]
+              }
+            },
+            {
+              "name": "Pistachio Latte",
+              "description": null,
+              "price": {
+                "sizes": [
+                  160,
+                  180,
+                  200
+                ]
+              }
+            },
+            {
+              "name": "Hot Matcha",
+              "description": null,
+              "price": {
+                "sizes": [
+                  120,
+                  135,
+                  150
+                ]
+              }
+            },
+            {
+              "name": "Hot Chocolate",
+              "description": null,
+              "price": {
+                "sizes": [
+                  140,
+                  155
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "section": "hot tea",
+          "note": null,
+          "columns": null,
+          "items": [
+            {
+              "name": "Black Tea",
+              "description": null,
+              "price": 65
+            },
+            {
+              "name": "Green Tea",
+              "description": null,
+              "price": 65
+            },
+            {
+              "name": "Earl Grey",
+              "description": null,
+              "price": 65
+            }
+          ]
+        },
+        {
+          "section": "cold signatures",
+          "note": null,
+          "columns": null,
+          "items": [
+            {
+              "name": "Iced Latte",
+              "description": null,
+              "price": 125
+            },
+            {
+              "name": "Iced Mocha Latte",
+              "description": null,
+              "price": 160
+            },
+            {
+              "name": "Iced Toffee Nut Latte",
+              "description": null,
+              "price": 160
+            },
+            {
+              "name": "Iced White Mocha Latte",
+              "description": null,
+              "price": 160
+            },
+            {
+              "name": "Iced Honey Latte",
+              "description": null,
+              "price": 160
+            },
+            {
+              "name": "Iced Spanish Latte",
+              "description": null,
+              "price": 140
+            },
+            {
+              "name": "Salted Vanilla Latte",
+              "description": null,
+              "price": 160
+            },
+            {
+              "name": "Blended Iced Coffee",
+              "description": null,
+              "price": 135
+            },
+            {
+              "name": "Caramel Iced Coffee",
+              "description": null,
+              "price": 145
+            },
+            {
+              "name": "Fresh Banana Iced Coffee",
+              "description": null,
+              "price": 145
+            },
+            {
+              "name": "Salted Caramel Iced Coffee",
+              "description": null,
+              "price": 145
+            },
+            {
+              "name": "Toffee Nut Iced Coffee",
+              "description": null,
+              "price": 150
+            },
+            {
+              "name": "Pistachio Iced Coffee",
+              "description": null,
+              "price": 180
+            },
+            {
+              "name": "White Mocha Iced Coffee",
+              "description": null,
+              "price": 160
+            },
+            {
+              "name": "Cold Brew",
+              "description": null,
+              "price": 145
+            }
+          ]
+        },
+        {
+          "section": "matcha",
+          "note": null,
+          "columns": "hot / iced / blended",
+          "items": [
+            {
+              "name": "Matcha Latte",
+              "description": null,
+              "price": {
+                "hot": 165,
+                "iced": 165,
+                "blended": null
+              }
+            },
+            {
+              "name": "Spanish Matcha",
+              "description": null,
+              "price": {
+                "hot": 180,
+                "iced": 180,
+                "blended": null
+              }
+            },
+            {
+              "name": "Strawberry Matcha",
+              "description": null,
+              "price": {
+                "hot": null,
+                "iced": 195,
+                "blended": 185
+              }
+            },
+            {
+              "name": "Salted Vanilla Matcha",
+              "description": null,
+              "price": {
+                "hot": null,
+                "iced": 190,
+                "blended": null
+              }
+            },
+            {
+              "name": "White Matcha",
+              "description": null,
+              "price": {
+                "hot": null,
+                "iced": null,
+                "blended": 175
+              }
+            }
+          ]
+        },
+        {
+          "section": "special drinks with ceremonial matcha",
+          "note": null,
+          "columns": "hot / iced / blended",
+          "items": [
+            {
+              "name": "Banana Bread Matcha",
+              "description": null,
+              "price": {
+                "hot": null,
+                "iced": null,
+                "blended": 185
+              }
+            },
+            {
+              "name": "Cinnamon Matcha",
+              "description": null,
+              "price": {
+                "hot": 185,
+                "iced": 185,
+                "blended": null
+              }
+            },
+            {
+              "name": "Mixed Berries Matcha",
+              "description": null,
+              "price": {
+                "hot": null,
+                "iced": null,
+                "blended": 185
+              }
+            }
+          ]
+        },
+        {
+          "section": "fresh juices",
+          "note": "Ask about our seasonal juices.",
+          "columns": null,
+          "items": [
+            {
+              "name": "Orange Juice",
+              "description": null,
+              "price": 115
+            },
+            {
+              "name": "Lemonade Juice",
+              "description": null,
+              "price": 100
+            },
+            {
+              "name": "Minted Lemon Juice",
+              "description": null,
+              "price": 110
+            },
+            {
+              "name": "Ginger Lemon Juice",
+              "description": null,
+              "price": 115
+            },
+            {
+              "name": "Pink Lemonade",
+              "description": null,
+              "price": 130
+            },
+            {
+              "name": "Peach Ice Tea",
+              "description": null,
+              "price": 135
+            }
+          ]
+        },
+        {
+          "section": "smoothies",
+          "note": null,
+          "columns": null,
+          "items": [
+            {
+              "name": "Strawberry",
+              "description": null,
+              "price": 110
+            },
+            {
+              "name": "Mango",
+              "description": null,
+              "price": 110
+            },
+            {
+              "name": "Sunrise Sunset",
+              "description": null,
+              "price": 120
+            },
+            {
+              "name": "Ginger Banana Mango",
+              "description": null,
+              "price": 115
+            },
+            {
+              "name": "Pina Colada",
+              "description": null,
+              "price": 160
+            },
+            {
+              "name": "Mango Passion",
+              "description": null,
+              "price": 125
+            },
+            {
+              "name": "Power Boost",
+              "description": "Granola, almond, banana & peanut butter.",
+              "price": 145
+            }
+          ]
+        },
+        {
+          "section": "mojitos",
+          "note": null,
+          "columns": null,
+          "items": [
+            {
+              "name": "Classic Mojito",
+              "description": null,
+              "price": 170
+            },
+            {
+              "name": "Passion Fruit Mojito",
+              "description": null,
+              "price": 195
+            },
+            {
+              "name": "Blue Curacao Mojito",
+              "description": null,
+              "price": 195
+            },
+            {
+              "name": "Cranberry Mojito",
+              "description": null,
+              "price": 195
+            },
+            {
+              "name": "Blueberry Mojito",
+              "description": null,
+              "price": 195
+            }
+          ]
+        },
+        {
+          "section": "shakes",
+          "note": null,
+          "columns": null,
+          "items": [
+            {
+              "name": "Chocolate Shake",
+              "description": null,
+              "price": 150
+            },
+            {
+              "name": "Vanilla Shake",
+              "description": null,
+              "price": 150
+            },
+            {
+              "name": "Strawberry Shake",
+              "description": null,
+              "price": 150
+            },
+            {
+              "name": "Mango Shake",
+              "description": null,
+              "price": 150
+            },
+            {
+              "name": "Oreo Shake",
+              "description": null,
+              "price": 150
+            },
+            {
+              "name": "Blueberry Shake",
+              "description": null,
+              "price": 150
+            }
+          ]
+        },
+        {
+          "section": "canned & bottled beverages",
+          "note": null,
+          "columns": null,
+          "items": [
+            {
+              "name": "Water",
+              "description": null,
+              "price": 25
+            },
+            {
+              "name": "Sparkling Water",
+              "description": null,
+              "price": 60
+            },
+            {
+              "name": "Soft Drinks",
+              "description": null,
+              "price": 45
+            },
+            {
+              "name": "Red Bull",
+              "description": null,
+              "price": 75
+            }
+          ]
+        },
+        {
+          "section": "winter drinks",
+          "note": null,
+          "columns": null,
+          "items": [
+            {
+              "name": "Maple Pecan Latte",
+              "description": null,
+              "price": 180
+            },
+            {
+              "name": "Raspberry Hot Chocolate",
+              "description": null,
+              "price": 180
+            },
+            {
+              "name": "Cinnamon Hot Chocolate",
+              "description": null,
+              "price": 200
+            }
+          ]
+        },
+        {
+          "section": "bagels",
+          "note": null,
+          "columns": null,
+          "items": [
+            {
+              "name": "Salmon Cream Cheese (brown bagel)",
+              "description": "Smoked salmon, cream cheese, baby rocca, capers, lettuce.",
+              "price": 275
+            },
+            {
+              "name": "Turkey & Cheese (white bagel)",
+              "description": "Smoked turkey, cheddar cheese, lettuce, pickles, cocktail sauce.",
+              "price": 220
+            }
+          ]
+        },
+        {
+          "section": "toasted sandwiches",
+          "note": null,
+          "columns": null,
+          "items": [
+            {
+              "name": "Two Cheese Pesto (ciabatta)",
+              "description": "Grilled halloumi, emmental cheese, pesto, tomato, lettuce, olives.",
+              "price": 230
+            },
+            {
+              "name": "Chicken Pesto Sandwich (ciabatta)",
+              "description": "Grilled chicken breast, emmental cheese, pesto, mayonnaise, lettuce.",
+              "price": 260
+            },
+            {
+              "name": "Chicken BBQ (ciabatta)",
+              "description": "Grilled chicken breast, emmental cheese, onions, bell pepper, mushroom, corn, BBQ sauce and mayo.",
+              "price": 270
+            }
+          ]
+        },
+        {
+          "section": "salads",
+          "note": null,
+          "columns": null,
+          "items": [
+            {
+              "name": "Loaded House Salad",
+              "description": "Grilled chicken breast, fusilli pasta, crispy tortilla, lettuce, rocket leaves, shredded carrots, olives, cherry tomatoes, corn, buffalo mozzarella, lemon mayo.",
+              "price": 260
+            },
+            {
+              "name": "High Protein Salad",
+              "description": "Quinoa, grilled chicken breast, hard boiled egg, lettuce, sweet corn, cherry tomatoes, shredded carrots, caramelized almond, honey mustard dressing.",
+              "price": 296,
+              "needs_check": true
+            },
+            {
+              "name": "Quinoa House Salad",
+              "description": "Quinoa, lettuce, baby rocca, cherry tomato, orange, apple, almond, pomegranate, orange mustard dressing.",
+              "price": 240
+            }
+          ]
+        },
+        {
+          "section": "wholesome bowls",
+          "note": null,
+          "columns": null,
+          "items": [
+            {
+              "name": "Honey Granola",
+              "description": "Greek yogurt, granola, honey, banana, peanut butter, caramelized almonds.",
+              "price": 171,
+              "needs_check": true
+            },
+            {
+              "name": "Seasonal Granola",
+              "description": "Granola, yogurt, chia seeds, with seasonal fruit.",
+              "price": 182,
+              "needs_check": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "west-el-balad",
+      "name": "West El Balad",
+      "area": "Cairo",
+      "menu_type": "downtown",
+      "maps": "https://maps.app.goo.gl/maiARtv5r14a2a4c7",
+      "source_file": "assets/menus/DD-WestElBalad-Menu.pdf",
+      "sections": [
+        {
+          "section": "signatures.",
+          "note": null,
+          "columns": "hot / iced / blended",
+          "items": [
+            {
+              "name": "Pour Over – V60",
+              "description": null,
+              "price": {
+                "hot": 170,
+                "iced": 170,
+                "blended": null
+              }
+            },
+            {
+              "name": "Espresso",
+              "description": null,
+              "price": {
+                "hot": 100,
+                "iced": null,
+                "blended": null
+              }
+            },
+            {
+              "name": "Americano",
+              "description": null,
+              "price": {
+                "hot": 110,
+                "iced": 110,
+                "blended": null
+              }
+            },
+            {
+              "name": "Macchiato",
+              "description": null,
+              "price": {
+                "hot": 110,
+                "iced": null,
+                "blended": null
+              }
+            },
+            {
+              "name": "Cortado",
+              "description": null,
+              "price": {
+                "hot": 110,
+                "iced": null,
+                "blended": null
+              }
+            },
+            {
+              "name": "Flat White",
+              "description": null,
+              "price": {
+                "hot": 130,
+                "iced": null,
+                "blended": null
+              }
+            },
+            {
+              "name": "Cappuccino",
+              "description": null,
+              "price": {
+                "hot": 135,
+                "iced": null,
+                "blended": null
+              }
+            },
+            {
+              "name": "Latte",
+              "description": null,
+              "price": {
+                "hot": 135,
+                "iced": 135,
+                "blended": 135
+              }
+            },
+            {
+              "name": "Spanish Latte",
+              "description": null,
+              "price": {
+                "hot": 165,
+                "iced": 165,
+                "blended": null
+              }
+            },
+            {
+              "name": "Mocha",
+              "description": null,
+              "price": {
+                "hot": 170,
+                "iced": null,
+                "blended": null
+              }
+            },
+            {
+              "name": "White Mocha",
+              "description": null,
+              "price": {
+                "hot": 170,
+                "iced": 170,
+                "blended": null
+              }
+            },
+            {
+              "name": "Salted Caramel Latte",
+              "description": null,
+              "price": {
+                "hot": 170,
+                "iced": 170,
+                "blended": 170
+              }
+            },
+            {
+              "name": "Salted Vanilla Latte",
+              "description": null,
+              "price": {
+                "hot": 170,
+                "iced": 170,
+                "blended": null
+              }
+            },
+            {
+              "name": "Honey Latte",
+              "description": null,
+              "price": {
+                "hot": 165,
+                "iced": 165,
+                "blended": null
+              }
+            },
+            {
+              "name": "Pistachio Latte",
+              "description": null,
+              "price": {
+                "hot": null,
+                "iced": null,
+                "blended": 190
+              }
+            },
+            {
+              "name": "Banana Latte",
+              "description": null,
+              "price": {
+                "hot": null,
+                "iced": null,
+                "blended": 160
+              }
+            }
+          ]
+        },
+        {
+          "section": "matcha.",
+          "note": null,
+          "columns": "hot / iced / blended",
+          "items": [
+            {
+              "name": "Matcha Latte",
+              "description": null,
+              "price": {
+                "hot": 180,
+                "iced": 180,
+                "blended": null
+              }
+            },
+            {
+              "name": "Spanish Matcha",
+              "description": null,
+              "price": {
+                "hot": 195,
+                "iced": 195,
+                "blended": null
+              }
+            },
+            {
+              "name": "Strawberry Matcha",
+              "description": null,
+              "price": {
+                "hot": null,
+                "iced": 210,
+                "blended": 210
+              }
+            },
+            {
+              "name": "Salted Vanilla Matcha",
+              "description": null,
+              "price": {
+                "hot": null,
+                "iced": 200,
+                "blended": null
+              }
+            },
+            {
+              "name": "White Matcha",
+              "description": null,
+              "price": {
+                "hot": null,
+                "iced": null,
+                "blended": 200
+              }
+            }
+          ]
+        },
+        {
+          "section": "mojitos.",
+          "note": null,
+          "columns": "iced",
+          "items": [
+            {
+              "name": "Classic",
+              "description": null,
+              "price": 145
+            },
+            {
+              "name": "Passion Fruit",
+              "description": null,
+              "price": 170
+            },
+            {
+              "name": "Strawberry",
+              "description": null,
+              "price": 170
+            },
+            {
+              "name": "Lychee",
+              "description": null,
+              "price": 170
+            }
+          ]
+        },
+        {
+          "section": "coolers.",
+          "note": null,
+          "columns": null,
+          "items": [
+            {
+              "name": "Peach Iced Tea (iced)",
+              "description": null,
+              "price": 165
+            },
+            {
+              "name": "Passion Fruit Iced Tea (iced)",
+              "description": null,
+              "price": 165
+            },
+            {
+              "name": "Lemon Iced Tea (iced)",
+              "description": null,
+              "price": 165
+            },
+            {
+              "name": "Mango Passion Smoothie (blended)",
+              "description": null,
+              "price": 185
+            },
+            {
+              "name": "Pink Lemonade (iced)",
+              "description": null,
+              "price": 170
+            },
+            {
+              "name": "Ginger Lemonade (blended)",
+              "description": null,
+              "price": 160
+            },
+            {
+              "name": "Orange Juice (iced)",
+              "description": null,
+              "price": 160
+            }
+          ]
+        },
+        {
+          "section": "canned & bottled.",
+          "note": null,
+          "columns": null,
+          "items": [
+            {
+              "name": "Water",
+              "description": null,
+              "price": 25
+            },
+            {
+              "name": "Soft Drinks",
+              "description": null,
+              "price": 65
+            },
+            {
+              "name": "Red Bull",
+              "description": null,
+              "price": 95
+            }
+          ]
+        },
+        {
+          "section": "add-ons.",
+          "note": null,
+          "columns": null,
+          "items": [
+            {
+              "name": "Espresso Shot",
+              "description": null,
+              "price": 30
+            },
+            {
+              "name": "Syrup",
+              "description": "Vanilla, Caramel, White Chocolate, Salted Caramel, Salted Vanilla, Cinnamon",
+              "price": 35
+            },
+            {
+              "name": "Puree",
+              "description": null,
+              "price": 40
+            },
+            {
+              "name": "Non-Dairy Milk",
+              "description": null,
+              "price": 45
+            }
+          ]
+        },
+        {
+          "section": "morning plates.",
+          "note": "Served until 3 PM, with roasted potatoes & a side salad.",
+          "columns": null,
+          "items": [
+            {
+              "name": "OG Breakfast",
+              "description": "Two eggs cooked your way with oriental sausage, cherry tomatoes, sautéed mushrooms, olives and toasted sourdough.",
+              "price": 410
+            },
+            {
+              "name": "Halloumi Omelet",
+              "description": "Three-egg omelet with halloumi cheese and thyme paste, and toasted sourdough.",
+              "price": 300
+            },
+            {
+              "name": "Farm House Omelet",
+              "description": "Three-egg omelet with pesto, onions, bell peppers, mushrooms, cherry tomatoes, and toasted sourdough.",
+              "price": 290
+            },
+            {
+              "name": "Egg Your Way",
+              "description": "Three eggs cooked your way: sunny-side up, scrambled, or omelet, served with toasted sourdough.",
+              "price": 260
+            },
+            {
+              "name": "Truffle Mushroom Omelet",
+              "description": "Three-egg omelet with mushrooms, cheddar, finished with truffle oil, and toasted sourdough.",
+              "price": 340
+            }
+          ]
+        },
+        {
+          "section": "open faced sourdough.",
+          "note": "Served with a side salad.",
+          "columns": null,
+          "items": [
+            {
+              "name": "Avocado Rush",
+              "description": "Fresh avocado with arugula and sesame seeds, drizzled with soy sauce on toasted sourdough.",
+              "price": 240
+            },
+            {
+              "name": "Power Breakfast",
+              "description": "Two eggs cooked your way with smoked salmon, arugula, cream cheese, and avocado on toasted sourdough.",
+              "price": 495
+            },
+            {
+              "name": "Jalapeño Ricotta & Egg",
+              "description": "Two eggs cooked your way with ricotta cheese, avocado, and jalapeños, finished with chili oil on toasted sourdough.",
+              "price": 350
+            }
+          ]
+        },
+        {
+          "section": "toasties.",
+          "note": "Served with a side salad.",
+          "columns": null,
+          "items": [
+            {
+              "name": "Turkey & Cheese Toastie",
+              "description": "Smoked turkey, with a melted blend of emmental, mozzarella, and cheddar, and lettuce with honey mustard in toasted sourdough.",
+              "price": 290
+            },
+            {
+              "name": "Hot Honey Halloumi Toastie",
+              "description": "Grilled halloumi, sun-dried tomatoes, arugula with pesto sauce and hot honey in toasted sourdough.",
+              "price": 275
+            },
+            {
+              "name": "Truffle Mushroom Toastie",
+              "description": "Sautéed mushrooms with a melted blend of emmental, mozzarella, and cheddar, finished with a drizzle of truffle oil in toasted sourdough.",
+              "price": 300
+            }
+          ]
+        },
+        {
+          "section": "bagels.",
+          "note": "Served with a side salad. (With your choice of white or brown bagel.)",
+          "columns": null,
+          "items": [
+            {
+              "name": "Two Cheese Pesto Bagel",
+              "description": "Grilled halloumi with mozzarella cheese, tomatoes, lettuce, and olives with pesto sauce.",
+              "price": 330
+            },
+            {
+              "name": "Turkey & Cheese Bagel",
+              "description": "Smoked turkey with melted emmental cheese, lettuce, and pickles with our special sauce.",
+              "price": 340
+            },
+            {
+              "name": "Smoked Salmon Bagel",
+              "description": "Smoked salmon with cream cheese, arugula, and capers.",
+              "price": 460
+            },
+            {
+              "name": "Roast Beef Bagel",
+              "description": "Roast beef with caramelized onions, emmental cheese, arugula, and lettuce, finished with pickles and truffle mayo.",
+              "price": 360
+            }
+          ]
+        },
+        {
+          "section": "salads.",
+          "note": null,
+          "columns": null,
+          "items": [
+            {
+              "name": "High Protein Salad",
+              "description": "Quinoa with chicken breast, boiled egg, avocado, lettuce, sweet corn, cherry tomatoes, and caramelized almonds with honey mustard dressing.",
+              "price": 310
+            },
+            {
+              "name": "Loaded House Salad",
+              "description": "Chicken breast with fusilli pasta, crispy tortilla, lettuce, shredded carrots, olives, buffalo mozzarella, and corn with lemon mayo dressing.",
+              "price": 280
+            },
+            {
+              "name": "Quinoa House Salad",
+              "description": "Quinoa with lettuce, arugula, cherry tomatoes, orange segments, apple, almonds, and pomegranate with orange mustard dressing.",
+              "price": 260
+            },
+            {
+              "name": "Goat Cheese & Beetroot Salad",
+              "description": "Beetroot with goat cheese, orange segments, lettuce, cranberries, and caramelized almonds with honey balsamic dressing.",
+              "price": 270
+            }
+          ]
+        },
+        {
+          "section": "pancakes.",
+          "note": null,
+          "columns": null,
+          "items": [
+            {
+              "name": "Chocolate & Banana Pancake",
+              "description": null,
+              "price": 280
+            },
+            {
+              "name": "Maple Butter Pancake",
+              "description": null,
+              "price": 250
+            }
+          ]
+        },
+        {
+          "section": "french toast bites.",
+          "note": null,
+          "columns": null,
+          "items": [
+            {
+              "name": "Nutella French Toast",
+              "description": null,
+              "price": 260
+            },
+            {
+              "name": "Pistachio Toast",
+              "description": null,
+              "price": 300
+            },
+            {
+              "name": "Maple French Toast",
+              "description": null,
+              "price": 240
+            }
+          ]
+        },
+        {
+          "section": "wholesome bowls.",
+          "note": null,
+          "columns": null,
+          "items": [
+            {
+              "name": "Honey Granola",
+              "description": "Plain granola with greek yogurt, honey, banana, peanut butter, and caramelized almonds.",
+              "price": 190
+            },
+            {
+              "name": "Seasonal Granola",
+              "description": "Plain granola with greek yogurt, honey, chia seeds, kiwi, and seasonal fruit.",
+              "price": 180
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

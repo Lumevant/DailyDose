@@ -1,0 +1,28 @@
+---
+import { BRANCHES, LINKS } from '../data/site';
+---
+<footer class="foot">
+  <img class="art" src="/img/illus/hand-mug-dark.svg" alt="" width="324" height="386" />
+  <div class="cols">
+    <div>
+      <h2>roasted in house,<br />always.</h2>
+      <p style="margin-top:1rem; max-width:34ch; opacity:.9">Speciality coffee, good food, and all the good stuff, daily. Since 2022, from El Gouna.</p>
+    </div>
+    <div>
+      <p class="eyebrow" style="color:var(--cream);opacity:.75">Visit</p>
+      <ul style="margin-top:.6rem">
+        {BRANCHES.map((b) => <li><a href={`/locations/${b.id}/`}>{b.name}</a> <span style="opacity:.7">· {b.area}</span></li>)}
+      </ul>
+    </div>
+    <div>
+      <p class="eyebrow" style="color:var(--cream);opacity:.75">Follow</p>
+      <ul style="margin-top:.6rem">
+        <li><a href={LINKS.instagram} rel="noopener" target="_blank">Instagram</a></li>
+        <li><a href={LINKS.tiktok} rel="noopener" target="_blank">TikTok</a></li>
+        <li><a href="/menu/">Full menu</a></li>
+      </ul>
+      <p style="margin-top:1rem; font-size:.9rem; opacity:.85">Loved your visit? Leave a review on Google Maps from your branch page.</p>
+    </div>
+  </div>
+  <p class="small">© Daily Dose Coffee Roasters. Prices in EGP include 14% VAT and are subject to service charge.</p>
+</footer>

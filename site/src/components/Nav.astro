@@ -1,0 +1,70 @@
+---
+interface Props { mode?: 'home' | 'page' }
+const { mode = 'page' } = Astro.props;
+// On the home page the links jump to sections; elsewhere they go back home.
+const p = mode === 'home' ? '' : '/';
+const links = [
+  { href: `${p}#story`, label: 'Our story', id: 'story' },
+  { href: `${p}#craft`, label: 'Roastery', id: 'craft' },
+  { href: '/menu/', label: 'Menu', id: 'menu' },
+  { href: `${p}#visit`, label: 'Locations', id: 'visit' },
+];
+---
+<header class="nav" data-nav>
+  <a class="nav__brand" href="/" aria-label="Daily Dose Coffee Roasters, home">
+    <img src="/img/logo-wide.webp" width="1200" height="257" alt="Daily Dose Coffee Roasters" />
+  </a>
+  <nav aria-label="Main">
+    <ul class="nav__links" id="nav-links">
+      {links.map((l) => <li><a href={mode === 'home' && l.id === 'menu' ? '#menu' : l.href} data-target={l.id}>{l.label}</a></li>)}
+    </ul>
+  </nav>
+  <a class="btn small nav__cta" href={`${p}#visit`}>Get directions</a>
+  <button class="nav__toggle" aria-expanded="false" aria-controls="nav-links" data-nav-toggle>
+    <span class="sr-only">Open menu</span><span aria-hidden="true">≡</span>
+  </button>
+  <div class="nav__progress" aria-hidden="true"><i data-progress></i></div>
+</header>
+
+<style>
+  .nav {
+    position: fixed; inset: 0 0 auto 0; z-index: 50;
+    display: flex; align-items: center; gap: 2rem;
+    padding: .9rem var(--pad);
+    background: color-mix(in srgb, var(--paper) 72%, transparent);
+    backdrop-filter: blur(10px) saturate(1.1);
+    -webkit-backdrop-filter: blur(10px) saturate(1.1);
+  }
+  .nav__brand img { height: 30px; width: auto; }
+  nav { margin-left: auto; }
+  .nav__links { list-style: none; display: flex; gap: 1.8rem; padding: 0; font-size: .95rem; font-weight: 500; }
+  .nav__links a { text-decoration: none; color: var(--forest); position: relative; padding: .3rem 0; }
+  .nav__links a::after { content: ''; position: absolute; left: 0; right: 0; bottom: -2px; height: 2px; background: var(--clay); transform: scaleX(0); transform-origin: left; transition: transform .5s var(--ease); }
+  .nav__links a:hover::after, .nav__links a[aria-current='true']::after { transform: scaleX(1); }
+  .nav__toggle { display: none; margin-left: auto; width: 44px; height: 44px; border-radius: 99px; border: 0; background: var(--surface); font-size: 1.3rem; cursor: pointer; }
+  .nav__progress { position: absolute; left: 0; right: 0; bottom: 0; height: 2px; }
+  .nav__progress i { display: block; height: 100%; width: 100%; background: var(--clay); transform-origin: left; transform: scaleX(0); }
+
+  @media (max-width: 860px) {
+    .nav { gap: 1rem; }
+    .nav__brand img { height: 26px; }
+    .nav__cta { display: none; }
+    .nav__toggle { display: grid; place-items: center; }
+    nav { position: absolute; top: 100%; left: 0; right: 0; margin: 0; }
+    .nav__links { display: none; flex-direction: column; gap: 0; background: var(--paper); padding: .5rem var(--pad) 1.2rem; box-shadow: var(--shadow); }
+    .nav__links li a { display: block; padding: .85rem 0; font-size: 1.1rem; border-bottom: 1px solid var(--rule); }
+    .nav[data-open] .nav__links { display: flex; }
+  }
+</style>
+
+<script>
+  const nav = document.querySelector<HTMLElement>('[data-nav]')!;
+  const toggle = nav.querySelector<HTMLButtonElement>('[data-nav-toggle]')!;
+  toggle.addEventListener('click', () => {
+    const open = !nav.hasAttribute('data-open');
+    nav.toggleAttribute('data-open', open);
+    toggle.setAttribute('aria-expanded', String(open));
+  });
+  nav.querySelectorAll('.nav__links a').forEach((a) =>
+    a.addEventListener('click', () => { nav.removeAttribute('data-open'); toggle.setAttribute('aria-expanded', 'false'); }));
+</script>

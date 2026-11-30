@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily Dose — Storyboard v2 review</title>
+<style>
+/* Local review only. Coolvetica is used here for development review, not for publishing. */
+@font-face { font-family: 'Coolvetica'; src: url('../daily-dose-assets/assets/fonts/Coolvetica.woff2') format('woff2'); font-display: swap; }
+@font-face { font-family: 'Google Sans'; src: url('../daily-dose-assets/assets/fonts/GoogleSans.woff2') format('woff2'); font-weight: 400 700; font-display: swap; }
+:root {
+  --paper:#FFF5D5; --surface:#FFFAE7; --green:#2B773A; --forest:#083000; --cream:#FFF6CF;
+  --maroon:#51140F; --clay:#C66442; --flame:#FE6239; --rule: color-mix(in srgb, var(--green) 24%, var(--paper));
+}
+* { box-sizing: border-box; margin: 0; }
+body { background: var(--paper); color: var(--forest); font-family: 'Google Sans', system-ui, sans-serif; line-height: 1.5; }
+.wrap { max-width: 1440px; margin: 0 auto; padding: 48px 32px 96px; }
+h1.page { font-family: 'Coolvetica', sans-serif; font-weight: 400; text-transform: lowercase; font-size: 56px; line-height: 1; letter-spacing: -.01em; }
+.lede { max-width: 70ch; margin-top: 12px; color: var(--green); }
+.legend { display: flex; flex-wrap: wrap; gap: 8px 20px; margin: 20px 0 8px; font-size: 14px; color: var(--green); }
+.tag { display: inline-block; font-size: 12px; font-weight: 600; padding: 2px 10px; border-radius: 99px; background: var(--forest); color: var(--cream); }
+.tag.warn { background: var(--clay); }
+.tag.ok { background: var(--green); }
+h2.sec { font-family: 'Coolvetica', sans-serif; font-weight: 400; font-size: 36px; text-transform: lowercase; margin: 64px 0 6px; }
+.sub { color: var(--green); margin-bottom: 20px; }
+nav.toc { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 18px; }
+nav.toc a { color: var(--forest); font-size: 14px; border: 1px solid var(--rule); border-radius: 99px; padding: 4px 12px; text-decoration: none; }
+
+/* ---------- section previews ---------- */
+.preview { display: grid; grid-template-columns: minmax(0, 1fr) 270px; gap: 24px; align-items: start; margin-bottom: 18px; }
+.label { font-size: 12px; text-transform: uppercase; letter-spacing: .08em; color: var(--green); margin-bottom: 6px; }
+.d, .m { position: relative; overflow: hidden; border-radius: 14px; background: #ddd center/cover no-repeat; box-shadow: 0 1px 0 var(--rule); container-type: inline-size; }
+.d { aspect-ratio: 16/9; }
+.m { aspect-ratio: 9/16; }
+.clean { margin-top: 10px; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.clean img { width: 100%; display: block; border-radius: 10px; }
+
+/* overlay system — sizes in container units so the mock scales with the box */
+.ov { position: absolute; color: var(--forest); }
+.nav { position: absolute; top: 3cqw; left: 4cqw; right: 4cqw; display: flex; align-items: center; justify-content: space-between; }
+.nav img { height: 3.2cqw; }
+.nav ul { list-style: none; display: flex; gap: 2.4cqw; padding: 0; font-size: 1.1cqw; font-weight: 500; }
+.btn { display: inline-block; background: var(--forest); color: var(--cream); border-radius: 99px; padding: .7em 1.4em; font-weight: 600; font-size: 1.1cqw; white-space: nowrap; }
+.btn.alt { background: transparent; color: var(--forest); box-shadow: inset 0 0 0 1.5px var(--forest); }
+.disp { font-family: 'Coolvetica', sans-serif; font-weight: 400; text-transform: lowercase; line-height: .95; letter-spacing: -.01em; }
+.eyebrow { font-size: 1cqw; text-transform: uppercase; letter-spacing: .14em; color: var(--clay); font-weight: 600; margin-bottom: 1cqw; }
+.body { font-size: 1.25cqw; color: var(--green); max-width: 30ch; margin-top: 1.4cqw; }
+.cue { position: absolute; bottom: 3cqw; left: 4cqw; font-size: 1cqw; color: var(--green); display: flex; align-items: center; gap: .8cqw; }
+.cue i { display: block; width: 1px; height: 3cqw; background: var(--green); }
+.stat { margin-top: 2cqw; display: flex; gap: 3cqw; }
+.stat b { display: block; font-family: 'Coolvetica', sans-serif; font-weight: 400; font-size: 3.6cqw; color: var(--clay); line-height: 1; }
+.stat span { font-size: 1cqw; color: var(--green); }
+.badge { margin-top: 2cqw; display: inline-flex; gap: .8cqw; align-items: center; font-size: 1cqw; background: var(--surface); padding: .8cqw 1.2cqw; border-radius: 99px; color: var(--forest); }
+.cards { position: absolute; left: 4cqw; right: 4cqw; bottom: 3.5cqw; display: grid; grid-template-columns: repeat(5, 1fr); gap: 1.2cqw; }
+.card { background: color-mix(in srgb, var(--surface) 92%, transparent); border-radius: 1.4cqw; padding: 1.2cqw 1.3cqw; }
+.card .n { font-family: 'Coolvetica', sans-serif; font-size: 1.7cqw; line-height: 1; text-transform: lowercase; }
+.card .t { font-size: .85cqw; color: var(--green); margin-top: .4cqw; }
+.card .p { font-size: 1.05cqw; font-weight: 600; margin-top: .9cqw; color: var(--clay); }
+.chip { display: inline-block; font-size: .95cqw; padding: .35em .9em; border-radius: 99px; background: var(--surface); color: var(--forest); }
+.chip.on { background: var(--forest); color: var(--cream); }
+.panel { position: absolute; top: 9cqw; bottom: 3cqw; right: 3cqw; width: 52cqw; background: var(--surface); border-radius: 2cqw; padding: 2.4cqw 2.6cqw; box-shadow: 0 1cqw 3cqw rgba(8,48,0,.10); }
+.panel .row { display: flex; gap: .7cqw; flex-wrap: wrap; margin-top: 1.1cqw; }
+.search { margin-top: 1.2cqw; border: 1.5px solid var(--rule); border-radius: 99px; padding: .6cqw 1.2cqw; font-size: 1cqw; color: var(--green); }
+.items { margin-top: 1.4cqw; display: grid; gap: 1cqw; }
+.item { display: grid; grid-template-columns: 1fr auto; gap: .3cqw 2cqw; border-bottom: 1px solid var(--rule); padding-bottom: .9cqw; }
+.item b { font-weight: 600; font-size: 1.15cqw; }
+.item s { text-decoration: none; font-size: .9cqw; color: var(--green); grid-column: 1; }
+.item em { font-style: normal; font-weight: 600; color: var(--clay); font-size: 1.15cqw; grid-row: 1; grid-column: 2; }
+.branches { margin-top: 2cqw; display: grid; grid-template-columns: 1fr 1fr; gap: 1cqw; max-width: 40cqw; }
+.br { background: color-mix(in srgb, var(--surface) 92%, transparent); border-radius: 1.2cqw; padding: 1cqw 1.2cqw; font-size: .95cqw; }
+.br b { display: block; font-size: 1.15cqw; }
+.br span { color: var(--green); }
+.br a { color: var(--clay); font-weight: 600; text-decoration: none; }
+
+/* mobile overlays use the narrower box, so sizes go up */
+.m .nav { top: 5cqw; left: 6cqw; right: 6cqw; }
+.m .nav img { height: 7cqw; }
+.m .burger { width: 9cqw; height: 9cqw; border-radius: 99px; background: var(--surface); display: grid; place-items: center; font-size: 4cqw; }
+.m .eyebrow { font-size: 3cqw; }
+.m .body { font-size: 3.9cqw; max-width: none; }
+.m .btn { font-size: 3.6cqw; }
+.m .cue { font-size: 3cqw; left: 6cqw; bottom: 5cqw; }
+.m .card .n { font-size: 5cqw; } .m .card .t { font-size: 2.8cqw; } .m .card .p { font-size: 3.4cqw; }
+.m .card { padding: 3.5cqw; border-radius: 4cqw; }
+.m .chip { font-size: 3cqw; }
+.sheet { position: absolute; left: 0; right: 0; bottom: 0; background: color-mix(in srgb, var(--paper) 94%, transparent); border-radius: 6cqw 6cqw 0 0; padding: 6cqw 6cqw 7cqw; }
+
+/* ---------- frame table ---------- */
+.frame { display: grid; grid-template-columns: minmax(0, 1fr) 200px minmax(280px, .9fr); gap: 20px; padding: 22px 0; border-top: 1px solid var(--rule); align-items: start; }
+.frame img { width: 100%; display: block; border-radius: 10px; }
+.frame h3 { font-family: 'Coolvetica', sans-serif; font-weight: 400; font-size: 26px; line-height: 1; }
+.frame dl { display: grid; grid-template-columns: 118px 1fr; gap: 4px 10px; font-size: 13.5px; margin-top: 10px; }
+.frame dt { color: var(--green); }
+.flag { margin-top: 10px; font-size: 13.5px; background: color-mix(in srgb, var(--clay) 14%, var(--paper)); border-left: 3px solid var(--clay); padding: 8px 10px; border-radius: 6px; }
+@media (max-width: 900px) { .preview, .frame { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <h1 class="page">daily dose — storyboard v2.</h1>
+  <p class="lede">Twelve landscape frames (Nano Banana Pro, 4K, 5504×3072), each with a phone crop cut from the same image. Below are the six website sections with the live text placed over the frames, then all twelve frames with their timing and notes. The website text is shown here for planning only; it never goes into the footage.</p>
+  <div class="legend"><span><span class="tag ok">OK</span> frame works on desktop and phone</span><span><span class="tag warn">Flag</span> needs a decision or a fix</span><span>Credits used: 64 (48 for the first batch + 16 for fixing F03, F05, F08 and F12). The old versions are kept in <code>storyboard/landscape-v1-replaced/</code>.</span></div>
+  <nav class="toc"><a href="#s1">1 Intro</a><a href="#s2">2 Our story</a><a href="#s3">3 Roasted in house</a><a href="#s4">4 Signatures</a><a href="#s5">5 Menu</a><a href="#s6">6 Visit us</a><a href="#frames">All 12 frames</a></nav>
+
+  <!-- ================= SECTION PREVIEWS ================= -->
+  <h2 class="sec" id="s1">1 — intro.</h2>
+  <p class="sub">Frame F01 · video 0–3.5 s · scroll 0–8%</p>
+  <div class="preview">
+    <div><div class="label">Desktop</div>
+      <div class="d" style="background-image:url(web/F01.jpg)">
+        <div class="nav"><img src="../daily-dose-assets/assets/img/logo-wide.webp" alt="Daily Dose Coffee Roasters"><ul><li>Our story</li><li>Menu</li><li>Locations</li></ul><span class="btn">Get directions</span></div>
+        <div class="ov" style="left:4cqw; top:38%">
+          <div class="disp" style="font-size:7.4cqw">more than<br>coffee.</div>
+          <p class="body">It’s a daily dose of everything good.</p>
+        </div>
+        <div class="cue"><i></i>scroll to brew</div>
+      </div></div>
+    <div><div class="label">Phone</div>
+      <div class="m" style="background-image:url(web/F01-m.jpg)">
+        <div class="nav"><img src="../daily-dose-assets/assets/img/logo-wide.webp" alt=""><span class="burger">≡</span></div>
+        <div class="ov" style="left:6cqw; right:6cqw; bottom:16cqw">
+          <div class="disp" style="font-size:15cqw">more than<br>coffee.</div>
+          <p class="body">It’s a daily dose of everything good.</p>
+        </div>
+        <div class="cue"><i></i>scroll to brew</div>
+      </div></div>
+  </div>
+
+  <h2 class="sec" id="s2">2 — our story.</h2>
+  <p class="sub">Frame F03 (v2) · video 3.5–9 s · scroll 8–22% · the right side is now clear for the text</p>
+  <div class="preview">
+    <div><div class="label">Desktop</div>
+      <div class="d" style="background-image:url(web/F03.jpg)">
+        <div class="ov" style="right:5cqw; top:20%; width:36cqw">
+          <div class="eyebrow">our story</div>
+          <div class="disp" style="font-size:4.6cqw">a cozy corner<br>in el gouna.</div>
+          <p class="body">It started as a home hobby: collecting coffees and experimenting. In 2022 it became a café by the marina in El Gouna. Today there are five Daily Dose spots across El Gouna and Cairo.</p>
+          <div class="stat"><div><b>2022</b><span>first cup, El Gouna</span></div><div><b>5</b><span>locations</span></div><div><b>~700K</b><span>cups last year</span></div></div>
+        </div>
+      </div></div>
+    <div><div class="label">Phone</div>
+      <div class="m" style="background-image:url(web/F03-m.jpg)">
+        <div class="sheet">
+          <div class="eyebrow">our story</div>
+          <div class="disp" style="font-size:9cqw">a cozy corner in el gouna.</div>
+          <p class="body">A home hobby that became a café by the marina in 2022. Five spots today.</p>
+        </div>
+      </div></div>
+  </div>
+
+  <h2 class="sec" id="s3">3 — roasted in house.</h2>
+  <p class="sub">Frames F05–F06 · video 9–15 s · scroll 22–36%</p>
+  <div class="preview">
+    <div><div class="label">Desktop</div>
+      <div class="d" style="background-image:url(web/F06.jpg)">
+        <div class="ov" style="left:4cqw; top:30%; width:34cqw">
+          <div class="eyebrow">the craft</div>
+          <div class="disp" style="font-size:5cqw">roasted in house,<br>always.</div>
+          <p class="body">Speciality coffee, good food, and all the good stuff, daily.</p>
+          <div class="badge">◎ Featured · SCA Coffee Design Awards 2023 · Branding</div>
+        </div>
+      </div></div>
+    <div><div class="label">Phone</div>
+      <div class="m" style="background-image:url(web/F06-m.jpg)">
+        <div class="ov" style="left:6cqw; right:6cqw; top:8cqw">
+          <div class="eyebrow">the craft</div>
+          <div class="disp" style="font-size:11cqw">roasted in house, always.</div>
+        </div>
+      </div></div>
+  </div>
+
+  <h2 class="sec" id="s4">4 — signatures.</h2>
+  <p class="sub">Frame F09 · video 15–20 s · scroll 36–50% · prices shown for Mivida</p>
+  <div class="preview">
+    <div><div class="label">Desktop</div>
+      <div class="d" style="background-image:url(web/F09.jpg)">
+        <div class="ov" style="left:4cqw; top:14%; width:30cqw">
+          <div class="disp" style="font-size:5cqw">signatures.</div>
+          <p class="body">Showing prices for <span class="chip on">Mivida ▾</span></p>
+        </div>
+        <div class="cards">
+          <div class="card"><div class="n">spanish latte</div><div class="t">hot · iced</div><div class="p">165</div></div>
+          <div class="card"><div class="n">salted caramel</div><div class="t">hot · iced · blended</div><div class="p">170</div></div>
+          <div class="card"><div class="n">pistachio latte</div><div class="t">blended</div><div class="p">190</div></div>
+          <div class="card"><div class="n">pour over v60</div><div class="t">hot · iced</div><div class="p">170</div></div>
+          <div class="card"><div class="n">spanish matcha</div><div class="t">hot · iced</div><div class="p">195</div></div>
+        </div>
+      </div></div>
+    <div><div class="label">Phone</div>
+      <div class="m" style="background-image:url(web/F09-m.jpg)">
+        <div class="ov" style="left:6cqw; right:6cqw; top:6cqw"><div class="disp" style="font-size:12cqw">signatures.</div></div>
+        <div class="ov" style="left:6cqw; bottom:7cqw; display:flex; gap:3cqw; width:140cqw">
+          <div class="card" style="width:54cqw"><div class="n">spanish latte</div><div class="t">hot · iced</div><div class="p">165 EGP</div></div>
+          <div class="card" style="width:54cqw"><div class="n">salted caramel</div><div class="t">hot · iced · blended</div><div class="p">170 EGP</div></div>
+        </div>
+      </div></div>
+  </div>
+
+  <h2 class="sec" id="s5">5 — the menu.</h2>
+  <p class="sub">Frames F10–F11 · video 20–24 s (slowed) · scroll 50–76% · real Mivida prices from the menu data</p>
+  <div class="preview">
+    <div><div class="label">Desktop</div>
+      <div class="d" style="background-image:url(web/F10.jpg)">
+        <div class="panel">
+          <div class="disp" style="font-size:3.4cqw">the menu.</div>
+          <div class="row"><span class="chip">Abu Tig Marina</span><span class="chip on">Mivida</span><span class="chip">The Driive</span><span class="chip">O West</span><span class="chip">West El Balad</span></div>
+          <div class="row"><span class="chip on">signatures</span><span class="chip">matcha</span><span class="chip">coolers</span><span class="chip">morning plates</span><span class="chip">bagels</span><span class="chip">sweet dose</span></div>
+          <div class="search">Search the menu — try “matcha”</div>
+          <div class="items">
+            <div class="item"><b>Spanish Latte</b><s>hot · iced</s><em>165</em></div>
+            <div class="item"><b>Salted Caramel Latte</b><s>hot · iced · blended</s><em>170</em></div>
+            <div class="item"><b>Honey Latte</b><s>hot · iced</s><em>165</em></div>
+            <div class="item"><b>Pistachio Latte</b><s>blended</s><em>190</em></div>
+          </div>
+        </div>
+      </div></div>
+    <div><div class="label">Phone</div>
+      <div class="m" style="background-image:url(web/F10-m.jpg); background-position: center 30%">
+        <div class="sheet" style="top:42%">
+          <div class="disp" style="font-size:10cqw">the menu.</div>
+          <div class="row" style="display:flex;gap:2cqw;flex-wrap:wrap;margin-top:3cqw"><span class="chip on">Mivida ▾</span><span class="chip">signatures</span><span class="chip">matcha</span></div>
+          <div class="items" style="margin-top:4cqw">
+            <div class="item"><b style="font-size:4cqw">Spanish Latte</b><em style="font-size:4cqw">165</em></div>
+            <div class="item"><b style="font-size:4cqw">Salted Caramel Latte</b><em style="font-size:4cqw">170</em></div>
+          </div>
+        </div>
+      </div></div>
+  </div>
+
+  <h2 class="sec" id="s6">6 — visit us.</h2>
+  <p class="sub">Frame F12 · video 24–30 s · scroll 76–100% · final hold</p>
+  <div class="preview">
+    <div><div class="label">Desktop</div>
+      <div class="d" style="background-image:url(web/F12.jpg)">
+        <div class="ov" style="left:4cqw; top:13%; width:44cqw">
+          <div class="disp" style="font-size:5.6cqw">see you<br>tomorrow?</div>
+          <div class="branches">
+            <div class="br"><b>Abu Tig Marina</b><span>El Gouna · 8 AM–11 PM</span><br><a>Directions →</a></div>
+            <div class="br"><b>Mivida</b><span>New Cairo</span><br><a>Directions →</a> · <a>Talabat →</a></div>
+            <div class="br"><b>The Driive</b><span>New Cairo</span><br><a>Directions →</a></div>
+            <div class="br"><b>O West</b><span>6th of October</span><br><a>Directions →</a></div>
+          </div>
+          <div style="margin-top:1.6cqw; display:flex; gap:1cqw"><span class="btn">Get directions</span><span class="btn alt">See the full menu</span></div>
+        </div>
+      </div></div>
+    <div><div class="label">Phone</div>
+      <div class="m" style="background-image:url(web/F12-m.jpg)">
+        <div class="ov" style="left:6cqw; right:6cqw; top:7cqw"><div class="disp" style="font-size:12cqw">see you tomorrow?</div></div>
+        <div class="ov" style="left:6cqw; right:6cqw; bottom:6cqw; display:grid; gap:2.5cqw">
+          <span class="btn" style="text-align:center">Get directions</span><span class="btn alt" style="text-align:center;background:var(--surface)">See the full menu</span>
+        </div>
+      </div></div>
+  </div>
+
+  <!-- ================= ALL FRAMES ================= -->
+  <h2 class="sec" id="frames">all 12 frames.</h2>
+  <p class="sub">Left: desktop 16:9 · middle: phone 9:16 crop from the same image (no extra credits) · right: timing and notes.</p>
+
+  <div class="frame"><img src="web/F01.jpg" alt="F01"><img src="web/F01-m.jpg" alt="F01 phone"><div><h3>F01 <span class="tag ok">OK</span></h3><dl>
+    <dt>Video / scroll</dt><dd>0.0 s · 0% · section 1 Intro (first screen)</dd>
+    <dt>Subject</dt><dd>One roasted bean, right third, raking light from the upper left, leaf shadow</dd>
+    <dt>Camera</dt><dd>Very slow push-in, about 10° rotation</dd>
+    <dt>Text</dt><dd>Desktop: left 55%. Phone: lower third.</dd>
+    <dt>Next</dt><dd>Push-in continues → F02</dd></dl></div></div>
+
+  <div class="frame"><img src="web/F02.jpg" alt="F02"><img src="web/F02-m.jpg" alt="F02 phone"><div><h3>F02 <span class="tag warn">Flag</span></h3><dl>
+    <dt>Video / scroll</dt><dd>2.5 s · 6% · end of Intro, text leaving</dd>
+    <dt>Subject</dt><dd>Same bean, closer and larger, crease detail</dd>
+    <dt>Camera</dt><dd>Push-in</dd>
+    <dt>Text</dt><dd>None (the intro text exits here)</dd>
+    <dt>Next</dt><dd>Beans start falling in → F03</dd></dl>
+    <p class="flag">Phone: the bean is wider than the phone crop, so its edge gets cut off. This is fine as an in-between moment, but a dedicated portrait frame would look cleaner (4 credits).</p></div></div>
+
+  <div class="frame"><img src="web/F03.jpg" alt="F03"><img src="web/F03-m.jpg" alt="F03 phone"><div><h3>F03 v2 <span class="tag ok">OK</span></h3><dl>
+    <dt>Video / scroll</dt><dd>5.0 s · 12% · section 2 Our story</dd>
+    <dt>Subject</dt><dd>A handful of beans tumbling in beside the hero bean</dd>
+    <dt>Camera</dt><dd>Push-in continues, slightly lower</dd>
+    <dt>Text</dt><dd>Desktop: right side. Phone: bottom sheet.</dd>
+    <dt>Next</dt><dd>Beans slide toward the grinder → F04</dd></dl>
+    <p class="flag" style="border-left-color:var(--green);background:color-mix(in srgb,var(--green) 10%,var(--paper))">Fixed: the hero bean and the falling beans now sit together on the left, and the right half is clear for the story text. The phone crop keeps the hero bean.</p></div></div>
+
+  <div class="frame"><img src="web/F04.jpg" alt="F04"><img src="web/F04-m.jpg" alt="F04 phone"><div><h3>F04 <span class="tag ok">OK</span></h3><dl>
+    <dt>Video / scroll</dt><dd>8.0 s · 20% · end of Our story</dd>
+    <dt>Subject</dt><dd>Beans pour over the edge of the cream surface into the steel grinder throat</dd>
+    <dt>Camera</dt><dd>Tilts down, following the beans</dd>
+    <dt>Text</dt><dd>Story text exits</dd>
+    <dt>Next</dt><dd>Into the burrs → F05</dd></dl></div></div>
+
+  <div class="frame"><img src="web/F05.jpg" alt="F05"><img src="web/F05-m.jpg" alt="F05 phone"><div><h3>F05 v2 <span class="tag ok">OK</span></h3><dl>
+    <dt>Video / scroll</dt><dd>10.5 s · 25% · section 3 Roasted in house</dd>
+    <dt>Subject</dt><dd>Burrs cracking beans into fragments</dd>
+    <dt>Camera</dt><dd>Follows down into the grinder</dd>
+    <dt>Text</dt><dd>Headline enters on the left</dd>
+    <dt>Next</dt><dd>Grounds fall from the chute → F06</dd></dl>
+    <p class="flag">Better: beans now drop into the grinding chamber and break between steel burrs, with grounds spilling out at the edge. It still isn't an exact match for a real grinder, because it shows two burrs side by side. The phone crop, which shows one burr, reads as accurate. I'd accept it; it's on screen for about 2 seconds.</p></div></div>
+
+  <div class="frame"><img src="web/F06.jpg" alt="F06"><img src="web/F06-m.jpg" alt="F06 phone"><div><h3>F06 <span class="tag ok">OK</span></h3><dl>
+    <dt>Video / scroll</dt><dd>13.0 s · 31% · Roasted in house</dd>
+    <dt>Subject</dt><dd>Grounds stream into the portafilter, a mound forms</dd>
+    <dt>Camera</dt><dd>Follows the stream down</dd>
+    <dt>Text</dt><dd>Desktop: left third. Phone: top.</dd>
+    <dt>Next</dt><dd>Level and tamp → F07</dd></dl></div></div>
+
+  <div class="frame"><img src="web/F07.jpg" alt="F07"><img src="web/F07-m.jpg" alt="F07 phone"><div><h3>F07 <span class="tag ok">OK</span></h3><dl>
+    <dt>Video / scroll</dt><dd>15.0 s · 36% · handover into Signatures</dd>
+    <dt>Subject</dt><dd>Tamped, level puck</dd>
+    <dt>Camera</dt><dd>Begins arcing down past the side of the portafilter</dd>
+    <dt>Text</dt><dd>Craft text exits</dd>
+    <dt>Next</dt><dd>Underside view → F08</dd></dl></div></div>
+
+  <div class="frame"><img src="web/F08.jpg" alt="F08"><img src="web/F08-m.jpg" alt="F08 phone"><div><h3>F08 v2 <span class="tag ok">OK</span></h3><dl>
+    <dt>Video / scroll</dt><dd>17.0 s · 42% · Signatures</dd>
+    <dt>Subject</dt><dd>First espresso drops through the basket underside</dd>
+    <dt>Camera</dt><dd>Low angle, looking up</dd>
+    <dt>Text</dt><dd>Signature cards along the bottom</dd>
+    <dt>Next</dt><dd>Drops merge into one stream → F09</dd></dl>
+    <p class="flag" style="border-left-color:var(--green);background:color-mix(in srgb,var(--green) 10%,var(--paper))">Fixed: small, round first drops form in the basket holes, and one drip is starting to fall from the centre. This leads cleanly into the single stream in F09.</p></div></div>
+
+  <div class="frame"><img src="web/F09.jpg" alt="F09"><img src="web/F09-m.jpg" alt="F09 phone"><div><h3>F09 <span class="tag ok">OK</span></h3><dl>
+    <dt>Video / scroll</dt><dd>19.5 s · 48% · Signatures</dd>
+    <dt>Subject</dt><dd>Single glossy espresso stream with crema</dd>
+    <dt>Camera</dt><dd>Tilts down along the stream</dd>
+    <dt>Text</dt><dd>Desktop: headline top-left, cards at the bottom. Phone: swipe cards.</dd>
+    <dt>Next</dt><dd>The stream leads down into the cup → F10</dd></dl></div></div>
+
+  <div class="frame"><img src="web/F10.jpg" alt="F10"><img src="web/F10-m.jpg" alt="F10 phone"><div><h3>F10 <span class="tag ok">OK</span></h3><dl>
+    <dt>Video / scroll</dt><dd>22.0 s · 55% · section 5 Menu</dd>
+    <dt>Subject</dt><dd>Espresso hits the ice and swirls through the milk behind the white logo. Straw in, no lid.</dd>
+    <dt>Camera</dt><dd>Nearly still, slow drift</dd>
+    <dt>Text</dt><dd>Desktop: menu panel on the right 55%. Phone: menu sheet over the lower 58%.</dd>
+    <dt>Next</dt><dd>Pour ends, the swirl settles → F11</dd></dl>
+    <p class="flag" style="border-left-color:var(--green);background:color-mix(in srgb,var(--green) 10%,var(--paper))">Logo check passed: dot-ring mark, “daily / dose”, “Coffee Roasters”, all in white and readable.</p></div></div>
+
+  <div class="frame"><img src="web/F11.jpg" alt="F11"><img src="web/F11-m.jpg" alt="F11 phone"><div><h3>F11 <span class="tag ok">OK</span></h3><dl>
+    <dt>Video / scroll</dt><dd>25.0 s · 78% · handover into Visit us</dd>
+    <dt>Subject</dt><dd>Full iced latte, condensation starting to form, greenery appearing behind</dd>
+    <dt>Camera</dt><dd>Pull-back begins</dd>
+    <dt>Text</dt><dd>Menu panel exits</dd>
+    <dt>Next</dt><dd>Pull back and arc to the final composition → F12</dd></dl></div></div>
+
+  <div class="frame"><img src="web/F12.jpg" alt="F12"><img src="web/F12-m.jpg" alt="F12 phone"><div><h3>F12 v2 <span class="tag ok">OK</span></h3><dl>
+    <dt>Video / scroll</dt><dd>30.0 s · 94–100% (final hold) · section 6 Visit us</dd>
+    <dt>Subject</dt><dd>Final hero cup on terrazzo, white arch and greenery, condensation</dd>
+    <dt>Camera</dt><dd>Settles and holds</dd>
+    <dt>Text</dt><dd>Desktop: left half (branches and calls to action). Phone: headline at the top, buttons at the bottom.</dd>
+    <dt>Next</dt><dd>— footer follows</dd></dl>
+    <p class="flag" style="border-left-color:var(--green);background:color-mix(in srgb,var(--green) 10%,var(--paper))">Fixed: open cup, no lid, black straw in the ice, condensation, and the white logo is crisp. The cup is a little larger in frame than in v1, but the left half is still clear for the branch cards.</p></div></div>
+</main>
+</body>
+</html>

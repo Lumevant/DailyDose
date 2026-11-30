@@ -1,0 +1,71 @@
+---
+import Base from '../../layouts/Base.astro';
+import MenuList from '../../components/MenuList.astro';
+import { BRANCHES, menuFor, PRICE_NOTE, slugify, formatPrice, type Branch } from '../../data/site';
+
+export function getStaticPaths() {
+  return BRANCHES.map((b) => ({ params: { branch: b.id }, props: { b } }));
+}
+const { b } = Astro.props as { b: Branch };
+const sections = menuFor(b.id);
+const shared = b.menuType === 'kiosk' ? BRANCHES.filter((x) => x.menuType === 'kiosk' && x.id !== b.id) : [];
+
+const jsonld = {
+  '@context': 'https://schema.org',
+  '@type': 'Menu',
+  name: `Daily Dose ${b.name} menu`,
+  inLanguage: 'en',
+  hasMenuSection: sections.map((s) => ({
+    '@type': 'MenuSection', name: s.section.replace(/\.$/, ''),
+    hasMenuItem: s.items.map((it) => ({
+      '@type': 'MenuItem', name: it.name, ...(it.description ? { description: it.description } : {}),
+      offers: { '@type': 'Offer', price: formatPrice(it.price).split(' / ').find((v) => v !== '–'), priceCurrency: 'EGP' },
+    })),
+  })),
+};
+---
+<Base title={`Menu — ${b.name}`} description={`Full menu and prices at Daily Dose ${b.name}, ${b.area}. Coffee, matcha, coolers, breakfast, bagels and more.`} jsonld={jsonld}>
+  <div class="page">
+    <header class="top">
+      <p class="eyebrow">menu · {b.area}</p>
+      <h1 class="display h2">{b.name}.</h1>
+      <nav class="chips" aria-label="Branches">
+        {BRANCHES.map((x) => <a class="chip" href={`/menu/${x.id}/`} aria-current={x.id === b.id ? 'page' : undefined}>{x.name}</a>)}
+      </nav>
+      {shared.length > 0 && <p class="muted">Same kiosk menu as {shared.map((s) => s.name).join(', ')}.</p>}
+      <label class="sr-only" for="q">Search this menu</label>
+      <input id="q" class="search" type="search" placeholder="Search this menu — try “bagel”" data-page-search autocomplete="off" style="max-width:520px" />
+    </header>
+    <div class="grid2">
+      <nav class="side" aria-label="Menu sections">
+        {sections.map((s) => <a href={`#${slugify(s.section)}`}>{s.section.replace(/\.$/, '')}</a>)}
+        <a class="btn small" style="margin-top:1rem; justify-self:start" href={b.maps} target="_blank" rel="noopener">Directions</a>
+        <a class="link" style="margin-top:.4rem" href={`/locations/${b.id}/`}>About this branch →</a>
+      </nav>
+      <div data-page-menu>
+        <MenuList branchId={b.id} headingLevel="h2" />
+        <p class="empty" data-page-empty hidden>Nothing matches that search.</p>
+        <p class="price-note">{PRICE_NOTE}</p>
+      </div>
+    </div>
+  </div>
+</Base>
+
+<script>
+  const q = document.querySelector<HTMLInputElement>('[data-page-search]');
+  const root = document.querySelector<HTMLElement>('[data-page-menu]');
+  const empty = document.querySelector<HTMLElement>('[data-page-empty]');
+  q?.addEventListener('input', () => {
+    const v = q.value.trim().toLowerCase();
+    let shown = 0;
+    root?.querySelectorAll<HTMLElement>('[data-menu-section]').forEach((sec) => {
+      let n = 0;
+      sec.querySelectorAll<HTMLElement>('[data-menu-item]').forEach((it) => {
+        const hit = !v || (it.dataset.search || '').includes(v);
+        it.hidden = !hit; if (hit) n++;
+      });
+      sec.hidden = n === 0; shown += n;
+    });
+    if (empty) empty.hidden = shown > 0;
+  });
+</script>

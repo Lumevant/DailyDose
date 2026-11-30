@@ -1,0 +1,40 @@
+---
+import '../styles/global.css';
+import Nav from '../components/Nav.astro';
+import Footer from '../components/Footer.astro';
+import { SITE } from '../data/site';
+
+interface Props { title?: string; description?: string; jsonld?: object | object[]; navMode?: 'home' | 'page'; ogImage?: string }
+const { title, description = SITE.description, jsonld, navMode = 'page', ogImage = '/media/poster-desktop.jpg' } = Astro.props;
+const fullTitle = title ? `${title} · ${SITE.name}` : `${SITE.name} — more than coffee.`;
+const canonical = new URL(Astro.url.pathname, Astro.site).href;
+---
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>{fullTitle}</title>
+  <meta name="description" content={description} />
+  <link rel="canonical" href={canonical} />
+  <meta name="theme-color" content="#FFF5D5" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content={fullTitle} />
+  <meta property="og:description" content={description} />
+  <meta property="og:image" content={new URL(ogImage, Astro.site).href} />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="/img/favicon.ico" sizes="any" />
+  <link rel="apple-touch-icon" href="/img/icon-192.png" />
+  <link rel="preload" href="/fonts/Coolvetica.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/GoogleSans.woff2" as="font" type="font/woff2" crossorigin />
+  <script is:inline>document.documentElement.classList.replace('no-js', 'js');</script>
+  {jsonld && <script type="application/ld+json" set:html={JSON.stringify(jsonld)} />}
+  <slot name="head" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <Nav mode={navMode} />
+  <main id="main"><slot /></main>
+  <Footer />
+</body>
+</html>

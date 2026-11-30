@@ -1,0 +1,14 @@
+# dependencies and build output
+node_modules/
+site/dist/
+site/.astro/
+
+# regenerable intermediates (the approved masters are kept)
+cinematic/review/*.mp4
+storyboard/pairs/
+storyboard/landscape-v1-replaced/
+
+# local tooling
+.claude/settings.local.json
+.DS_Store
+Thumbs.db

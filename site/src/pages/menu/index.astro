@@ -1,0 +1,24 @@
+---
+import Base from '../../layouts/Base.astro';
+import { BRANCHES } from '../../data/site';
+---
+<Base title="Menus" description="Daily Dose menus and prices for every branch: El Gouna, Mivida, The Driive, O West and West El Balad.">
+  <div class="page">
+    <header class="top">
+      <p class="eyebrow">menus</p>
+      <h1 class="display h2">pick your daily dose.</h1>
+      <p class="body">Each branch has its own menu and prices. Choose yours:</p>
+    </header>
+    <ul class="pick">
+      {BRANCHES.map((b) => (
+        <li><a href={`/menu/${b.id}/`}><span class="display">{b.name}</span><span class="muted">{b.area} · {b.format}</span></a></li>
+      ))}
+    </ul>
+  </div>
+</Base>
+<style>
+  .pick { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 1rem; }
+  .pick a { display: grid; gap: .3rem; padding: 1.4rem; border-radius: var(--r); background: var(--surface); text-decoration: none; box-shadow: var(--shadow); transition: transform .5s var(--ease); }
+  .pick a:hover { transform: translateY(-3px); }
+  .pick .display { font-size: 1.8rem; line-height: 1; }
+</style>
